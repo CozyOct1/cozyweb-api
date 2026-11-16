@@ -2,6 +2,8 @@
 
 CozyWeb Homelab 的轻量只读状态接口和服务仪表盘。
 
+当前版本：`1.2.1`。状态中心、Swagger UI 和 ReDoc 使用同一套本地托管的 CozyWeb API 图标，不依赖外部 favicon 服务。
+
 ## 入口
 
 - 仪表盘：`https://api.cozyweb.cloud/`
@@ -11,6 +13,10 @@ CozyWeb Homelab 的轻量只读状态接口和服务仪表盘。
 - 项目进度：`/api/projects`
 - 版本信息：`/api/version`
 - API 文档：`/docs`（由 Caddy Basic Auth 保护）
+- ReDoc：`/redoc`（由 Caddy Basic Auth 保护）
+- SVG 图标：`/favicon.svg`
+- 兼容 favicon：`/favicon.ico`
+- Apple Touch 图标：`/apple-touch-icon.png`
 
 ## 安全边界
 

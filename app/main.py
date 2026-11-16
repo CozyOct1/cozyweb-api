@@ -1,16 +1,19 @@
 from datetime import UTC, datetime
 from html import escape
+from pathlib import Path
 from time import monotonic
 from typing import Literal
 
 from fastapi import FastAPI
+from fastapi.openapi.docs import get_redoc_html, get_swagger_ui_html
 from pydantic import BaseModel, HttpUrl
-from starlette.responses import HTMLResponse
+from starlette.responses import FileResponse, HTMLResponse
 
 
-API_VERSION = "1.2.0"
+API_VERSION = "1.2.1"
 STARTED_AT = datetime.now(UTC)
 STARTED_MONOTONIC = monotonic()
+ASSET_DIR = Path(__file__).parent / "assets"
 
 
 class Service(BaseModel):
@@ -57,7 +60,50 @@ app = FastAPI(
     version=API_VERSION,
     contact={"name": "cozy"},
     license_info={"name": "Private Homelab API"},
+    docs_url=None,
+    redoc_url=None,
 )
+
+
+def icon_response(filename: str, media_type: str) -> FileResponse:
+    return FileResponse(
+        ASSET_DIR / filename,
+        media_type=media_type,
+        headers={"Cache-Control": "public, max-age=604800"},
+    )
+
+
+@app.get("/favicon.svg", include_in_schema=False)
+def favicon_svg() -> FileResponse:
+    return icon_response("cozyweb-api-icon.svg", "image/svg+xml")
+
+
+@app.get("/favicon.ico", include_in_schema=False)
+def favicon_ico() -> FileResponse:
+    return icon_response("favicon.ico", "image/vnd.microsoft.icon")
+
+
+@app.get("/apple-touch-icon.png", include_in_schema=False)
+def apple_touch_icon() -> FileResponse:
+    return icon_response("apple-touch-icon.png", "image/png")
+
+
+@app.get("/docs", include_in_schema=False)
+def swagger_docs() -> HTMLResponse:
+    return get_swagger_ui_html(
+        openapi_url=app.openapi_url,
+        title=f"{app.title} · Swagger UI",
+        swagger_favicon_url="/favicon.ico",
+    )
+
+
+@app.get("/redoc", include_in_schema=False)
+def redoc_docs() -> HTMLResponse:
+    return get_redoc_html(
+        openapi_url=app.openapi_url,
+        title=f"{app.title} · ReDoc",
+        redoc_favicon_url="/favicon.ico",
+    )
 
 
 @app.get("/", response_class=HTMLResponse, include_in_schema=False)
@@ -94,6 +140,10 @@ def dashboard() -> HTMLResponse:
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="CozyWeb Homelab 状态、服务入口与项目进度">
     <meta name="color-scheme" content="light">
+    <meta name="theme-color" content="#173b32">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="alternate icon" href="/favicon.ico">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
     <title>CozyWeb · 状态中心</title>
     <style>
         :root {{ --ink:#17211d; --muted:#66736d; --line:#dce5df; --paper:#f7f8f4; --card:#fff;
@@ -105,7 +155,10 @@ def dashboard() -> HTMLResponse:
             background:linear-gradient(90deg,#176b4d,#6b9f7b 55%,#d7a349); }}
         .shell {{ width:min(1120px,calc(100% - 40px)); margin:0 auto; padding:72px 0 56px; }}
         header {{ display:flex; align-items:flex-end; justify-content:space-between; gap:32px; margin-bottom:34px; }}
+        .brand-line {{ display:flex; align-items:center; gap:11px; margin-bottom:12px; }}
+        .brand-icon {{ width:36px; height:36px; border-radius:50%; box-shadow:0 5px 16px rgba(23,59,50,.18); }}
         .eyebrow {{ margin:0 0 10px; color:var(--green); font-size:12px; font-weight:800; letter-spacing:.16em; }}
+        .brand-line .eyebrow {{ margin:0; }}
         h1 {{ margin:0; max-width:700px; font-family:Georgia,"Songti SC",serif; font-size:clamp(40px,6vw,72px);
             font-weight:500; letter-spacing:-.045em; line-height:1.02; }}
         .lede {{ margin:18px 0 0; max-width:620px; color:var(--muted); font-size:17px; }}
@@ -162,7 +215,8 @@ def dashboard() -> HTMLResponse:
 <body>
     <main class="shell">
         <header>
-            <div><p class="eyebrow">COZYWEB HOMELAB</p><h1>自己的小型<br>互联网基础设施</h1>
+            <div><div class="brand-line"><img class="brand-icon" src="/favicon.svg" alt="CozyWeb API">
+                <p class="eyebrow">COZYWEB HOMELAB</p></div><h1>自己的小型<br>互联网基础设施</h1>
                 <p class="lede">这里汇总 CozyWeb 的服务入口、建设进度与开放 API。系统保持轻量、可恢复，并由自己掌控。</p></div>
             <div class="health"><span>API 运行正常</span><small>版本 {API_VERSION} · 只读公开信息</small></div>
         </header>
