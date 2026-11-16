@@ -1,0 +1,19 @@
+[Unit]
+Description=Collect read-only CozyWeb host status snapshot
+After=docker.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/libexec/cozyweb-api-collector
+User=root
+Group=root
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectHome=true
+ProtectSystem=strict
+ReadWritePaths=/var/lib/cozyweb-api
+RestrictAddressFamilies=AF_UNIX
+LockPersonality=true
+MemoryDenyWriteExecute=true
+RestrictSUIDSGID=true
+

@@ -19,7 +19,7 @@ const config: ZudokuConfig = {
   },
   metadata: {
     title: "CozyWeb API 开发者门户",
-    description: "CozyWeb Homelab 的轻量、只读 API 开发者文档。",
+    description: "CozyWeb Homelab 的完整只读运维与服务 API。",
     favicon: "/cozyweb-api.svg",
     applicationName: "CozyWeb API",
     creator: "cozy",
@@ -88,7 +88,7 @@ const config: ZudokuConfig = {
       llmsTxt: true,
       llmsTxtFull: true,
       title: "CozyWeb API",
-      description: "CozyWeb Homelab 的轻量只读 API 文档。",
+      description: "CozyWeb Homelab 的完整只读运维与服务 API。",
     },
   },
   theme: {

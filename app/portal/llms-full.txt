@@ -18,7 +18,11 @@ URL: /docs/security
 
 ## 公开 JSON 接口
 
-`/health` 和 `/api/*` 只返回经挑选的非敏感信息，可直接通过 HTTPS 读取。它们不接受写操作，也不暴露容器、数据库、文件系统或管理 API。
+`/health`、`/api/v1/meta`、`/api/v1/overview` 及兼容用的低敏感旧接口可直接通过 HTTPS 读取。它们不接受写操作。
+
+## 受保护的运维数据
+
+`/api/v1/infrastructure/*`、`/api/v1/services*`、`/api/v1/backups/*` 和 `/api/v1/automation` 使用与开发者门户相同的 Caddy Basic Auth。它们只读取由宿主机采集器产生的静态 JSON 快照。
 
 ## 受保护的开发者门户
 
@@ -34,6 +38,8 @@ URL: /docs/security
 - HTTP 自动跳转到 HTTPS。
 - 数据库、Docker API 和 Caddy Admin API 均不公开。
 - 公开 API 保持只读，写接口必须在未来单独设计认证和授权。
+- API 容器不挂载 Docker Socket，不能调用 systemctl，不能执行宿主机命令。
+- 所有路径均限制为每客户端每分钟 120 次请求。
 
 
 
@@ -41,7 +47,7 @@ URL: /docs/security
 
 ## Document: CozyWeb API
 
-CozyWeb Homelab 的轻量、只读开发接口。
+CozyWeb Homelab 的完整只读运维与服务 API。
 
 URL: /docs/introduction
 
@@ -50,17 +56,18 @@ URL: /docs/introduction
 
 # 使用 CozyWeb API 构建自动化
 
-CozyWeb API 是这套 Homelab 的程序化入口。它以 FastAPI 提供稳定的 JSON 接口，用于读取平台状态、服务目录和建设信息。
+CozyWeb API 是这套 Homelab 的程序化入口。它以 FastAPI 提供稳定的 JSON 接口，用于读取宿主机资源、容器状态、服务目录、加密备份、systemd 自动化和七天历史指标。
 
 :::tip[当前版本]
-API `v1.3.0` · HTTPS · JSON · 只读
+API `v2.0.0` · HTTPS · JSON · 只读
 :::
 
 ## 核心特性
 
 - **OpenAPI 驱动**：接口文档与 FastAPI 数据模型保持同步。
-- **轻量只读**：不提供修改服务、控制容器或写入数据的能力。
-- **安全分层**：健康检查和 JSON 接口可公开读取，开发者门户受认证保护。
+- **完整只读**：提供真实运维数据，但不提供命令执行、Docker 控制或文件写入。
+- **安全分层**：健康检查和低敏感摘要公开，精确主机、容器和备份数据受认证保护。
+- **隔离采集**：宿主机采集器仅写入 JSON 快照，API 容器只读挂载，不挂载 Docker Socket。
 - **可自动化**：可供监控、脚本、个人工具和后续应用复用。
 
 ## 基础地址
@@ -76,7 +83,7 @@ curl --fail --silent https://api.cozyweb.cloud/health
 ```
 
 ```json
-{"status":"ok"}
+{"status":"ok","snapshot":"fresh","version":"2.0.0"}
 ```
 
 [查看快速开始](/docs/getting-started) · [浏览 API Reference](/docs/reference)
@@ -101,16 +108,16 @@ CozyWeb API 使用标准 HTTPS 和 JSON，无需安装专用 SDK。
 ## cURL
 
 ```bash
-curl --fail --silent https://api.cozyweb.cloud/api/status
+curl --fail --silent https://api.cozyweb.cloud/api/v1/overview
 ```
 
 ## JavaScript
 
 ```javascript
-const response = await fetch("https://api.cozyweb.cloud/api/status");
+const response = await fetch("https://api.cozyweb.cloud/api/v1/overview");
 if (!response.ok) throw new Error(`HTTP ${response.status}`);
 const status = await response.json();
-console.log(status.api_version);
+console.log(status.services.containers_running);
 ```
 
 ## Python
@@ -119,10 +126,10 @@ console.log(status.api_version);
 from urllib.request import urlopen
 import json
 
-with urlopen("https://api.cozyweb.cloud/api/status", timeout=5) as response:
+with urlopen("https://api.cozyweb.cloud/api/v1/overview", timeout=5) as response:
     status = json.load(response)
 
-print(status["api_version"])
+print(status["services"]["containers_running"])
 ```
 
 ## 接口选择
@@ -130,10 +137,14 @@ print(status["api_version"])
 | 目标 | 接口 |
 |---|---|
 | 只确认 API 是否可用 | `GET /health` |
-| 读取版本、运行时间和统计 | `GET /api/status` |
-| 读取 CozyWeb 服务数据 | `GET /api/services` |
-| 读取建设数据 | `GET /api/projects` |
-| 读取精确 API 版本 | `GET /api/version` |
+| 读取公开平台摘要 | `GET /api/v1/overview` |
+| 读取宿主机 CPU、内存、Swap、磁盘 | `GET /api/v1/infrastructure/system` |
+| 读取容器运行和健康状态 | `GET /api/v1/infrastructure/containers` |
+| 读取五分钟粒度历史指标 | `GET /api/v1/infrastructure/history` |
+| 读取服务目录与实时状态 | `GET /api/v1/services` |
+| 读取最新加密备份 | `GET /api/v1/backups/latest` |
+| 读取自动备份 timer | `GET /api/v1/automation` |
+| 读取 API 能力与版本 | `GET /api/v1/meta` |
 
 :::note
 请在客户端设置合理超时。监控请求建议使用 3–5 秒。
@@ -190,6 +201,15 @@ URL: /docs/changelog
 # 版本记录
 
 # 版本记录
+
+## 2.0.0 · Homelab API
+
+- 新增宿主机 CPU、内存、Swap、磁盘、网络和负载快照。
+- 新增容器运行状态、服务实时状态和七天指标历史。
+- 新增最新 age 加密备份与 systemd timer 状态。
+- 增加请求 ID、缓存策略、错误码和每分钟 120 次限流。
+- 使用宿主机采集器到只读 JSON 挂载的隔离架构，不向 API 容器暴露 Docker Socket。
+- 保留 1.x 接口且标记为 deprecated。
 
 ## 1.3.0 · Zudoku 开发者门户
 

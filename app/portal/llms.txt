@@ -1,11 +1,11 @@
 # CozyWeb API
 
-> CozyWeb Homelab 的轻量只读 API 文档。
+> CozyWeb Homelab 的完整只读运维与服务 API。
 
 ## Documentation
 
 - [访问与安全](/docs/security.md): CozyWeb API 的公开边界、认证和数据原则。
-- [CozyWeb API](/docs/introduction.md): CozyWeb Homelab 的轻量、只读开发接口。
+- [CozyWeb API](/docs/introduction.md): CozyWeb Homelab 的完整只读运维与服务 API。
 - [快速开始](/docs/getting-started.md): 用 cURL、JavaScript 或 Python 读取 CozyWeb API。
 - [响应与错误](/docs/errors.md): CozyWeb API 的 JSON 响应、HTTP 状态码和客户端处理建议。
 - [版本记录](/docs/changelog.md): CozyWeb API 与开发者门户的变更记录。

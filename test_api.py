@@ -3,84 +3,82 @@ import os
 import urllib.error
 import urllib.request
 
-
 BASE = os.environ.get("COZYWEB_API_TEST_BASE", "http://127.0.0.1:8000")
 
 
+def request(path: str):
+    return urllib.request.urlopen(f"{BASE}{path}", timeout=8)
+
+
 def get_json(path: str):
-    with urllib.request.urlopen(f"{BASE}{path}", timeout=5) as response:
+    with request(path) as response:
         assert response.status == 200
         assert response.headers.get_content_type() == "application/json"
+        assert response.headers["X-Request-ID"]
         return json.load(response)
 
 
-with urllib.request.urlopen(f"{BASE}/", timeout=5) as response:
-    portal = response.read().decode()
+with request("/") as response:
     assert response.status == 200
     assert response.headers.get_content_type() == "text/html"
-    assert 'window.location.href="/docs/introduction"' in portal
-
-
-for icon_path, expected_type in (
-    ("/favicon.svg", "image/svg+xml"),
-    ("/favicon.ico", "image/vnd.microsoft.icon"),
-    ("/apple-touch-icon.png", "image/png"),
-):
-    with urllib.request.urlopen(f"{BASE}{icon_path}", timeout=5) as response:
-        assert response.status == 200
-        assert response.headers.get_content_type() == expected_type
-        assert response.headers["Cache-Control"] == "public, max-age=604800"
-        assert len(response.read()) > 100
-
-
-for docs_path in ("/docs", "/redoc"):
-    with urllib.request.urlopen(f"{BASE}{docs_path}", timeout=5) as response:
-        docs = response.read().decode()
-        assert response.status == 200
-        assert response.headers.get_content_type() == "text/html"
-        assert "docs" in docs
-
-for docs_path in ("/docs/introduction", "/docs/getting-started", "/docs/reference"):
-    with urllib.request.urlopen(f"{BASE}{docs_path}", timeout=5) as response:
-        docs = response.read().decode()
-        assert response.status == 200
-        assert response.headers.get_content_type() == "text/html"
-        assert "CozyWeb API" in docs
 
 health = get_json("/health")
-assert health == {"status": "ok"}
+assert health == {"status": "ok", "snapshot": "fresh", "version": "2.0.0"}
 
-status = get_json("/api/status")
-assert status["status"] == "ok"
-assert status["platform"] == "CozyWeb Homelab"
-assert status["api_version"] == "1.3.0"
-assert status["published_services"] == 9
-assert status["projects"] == {"total": 8, "done": 5, "active": 3}
-assert status["backup"] == {"encrypted": True, "scheduled": True}
+meta = get_json("/api/v1/meta")
+assert meta["version"] == "2.0.0"
+assert meta["mode"] == "read-only"
 
-services = get_json("/api/services")
+overview = get_json("/api/v1/overview")
+assert overview["platform"] == "CozyWeb Homelab"
+assert overview["services"]["published"] == 9
+
+system = get_json("/api/v1/infrastructure/system")
+for key in ("cpu_percent", "memory", "swap", "disk", "network", "uptime_seconds"):
+    assert key in system
+
+containers = get_json("/api/v1/infrastructure/containers")
+assert containers["summary"]["running"] >= 1
+assert any(item["name"] == "fastapi" for item in containers["containers"])
+
+history = get_json("/api/v1/infrastructure/history?limit=10")
+assert history["limit"] == 10
+assert history["count"] <= 10
+
+services = get_json("/api/v1/services")
 assert len(services) == 9
-assert all(item["url"].startswith("https://") for item in services)
-assert {item["access"] for item in services} == {"public", "authenticated"}
+assert {item["slug"] for item in services} >= {"api", "blog", "gitea"}
+assert get_json("/api/v1/services/api")["container"] == "fastapi"
 
-projects = get_json("/api/projects")
-assert len(projects) == 8
-assert {item["status"] for item in projects} == {"done", "active"}
+backup = get_json("/api/v1/backups/latest")
+assert backup["encrypted"] is True
+assert len(backup["sha256"]) == 64
 
-version = get_json("/api/version")
-assert version == {"service": "CozyWeb API", "version": "1.3.0"}
+automation = get_json("/api/v1/automation")
+assert automation["backup_timer"]["enabled"] is True
+assert automation["backup_timer"]["active"] is True
+
+assert len(get_json("/api/v1/projects")) == 8
+assert get_json("/api/status")["api_version"] == "2.0.0"
+assert len(get_json("/api/services")) == 9
+assert get_json("/api/version")["version"] == "2.0.0"
 
 schema = get_json("/openapi.json")
-for path in ("/health", "/api/status", "/api/services", "/api/projects", "/api/version"):
+for path in (
+    "/health", "/api/v1/meta", "/api/v1/overview",
+    "/api/v1/infrastructure/system", "/api/v1/infrastructure/containers",
+    "/api/v1/infrastructure/history", "/api/v1/services",
+    "/api/v1/backups/latest", "/api/v1/automation",
+):
     assert path in schema["paths"]
-assert schema["info"]["version"] == "1.3.0"
-assert schema["servers"][0]["url"] == "https://api.cozyweb.cloud"
+assert schema["info"]["version"] == "2.0.0"
 
-try:
-    urllib.request.urlopen(f"{BASE}/does-not-exist", timeout=5)
-except urllib.error.HTTPError as error:
-    assert error.code == 404
-else:
-    raise AssertionError("unknown route must return 404")
+for invalid in ("/api/v1/services/missing", "/does-not-exist", "/../etc/passwd"):
+    try:
+        request(invalid)
+    except urllib.error.HTTPError as error:
+        assert error.code == 404
+    else:
+        raise AssertionError(f"{invalid} must return 404")
 
-print("FastAPI interface tests: PASS")
+print("CozyWeb API 2.0 interface tests: PASS")

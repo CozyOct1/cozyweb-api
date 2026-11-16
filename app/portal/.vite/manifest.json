@@ -1114,10 +1114,10 @@
       "_createLucideIcon-dpyInQuO.js"
     ]
   },
-  "node_modules/.zudoku/processed/docs-reference-cozyweb-openapi.json.js?d=1794816047640": {
-    "file": "assets/docs-reference-cozyweb-openapi.json-BLLZM8_H.js",
+  "node_modules/.zudoku/processed/docs-reference-cozyweb-openapi.json.js?d=1794820130557": {
+    "file": "assets/docs-reference-cozyweb-openapi.json-C13gXg8W.js",
     "name": "docs-reference-cozyweb-openapi.json",
-    "src": "node_modules/.zudoku/processed/docs-reference-cozyweb-openapi.json.js?d=1794816047640",
+    "src": "node_modules/.zudoku/processed/docs-reference-cozyweb-openapi.json.js?d=1794820130557",
     "isDynamicEntry": true
   },
   "node_modules/@fontsource-variable/geist-mono/files/geist-mono-cyrillic-ext-wght-normal.woff2": {
@@ -1319,7 +1319,7 @@
     ]
   },
   "node_modules/zudoku/src/app/entry.client.tsx": {
-    "file": "assets/entry.client-BIlGdKI3.js",
+    "file": "assets/entry.client-BYKtIdc9.js",
     "name": "entry.client",
     "src": "node_modules/zudoku/src/app/entry.client.tsx",
     "isEntry": true,
@@ -1366,7 +1366,7 @@
       "_Spinner-DhDugmhf.js"
     ],
     "dynamicImports": [
-      "node_modules/.zudoku/processed/docs-reference-cozyweb-openapi.json.js?d=1794816047640",
+      "node_modules/.zudoku/processed/docs-reference-cozyweb-openapi.json.js?d=1794820130557",
       "node_modules/zudoku/src/lib/plugins/markdown/MdxPage.tsx",
       "pages/docs/security.mdx",
       "pages/docs/introduction.mdx",
@@ -2133,7 +2133,7 @@
     ]
   },
   "pages/docs/changelog.mdx": {
-    "file": "assets/changelog-8ZT91BYd.js",
+    "file": "assets/changelog-BpnOjDB9.js",
     "name": "changelog",
     "src": "pages/docs/changelog.mdx",
     "isDynamicEntry": true,
@@ -2143,7 +2143,7 @@
     ]
   },
   "pages/docs/errors.mdx": {
-    "file": "assets/errors-BZUUKVt3.js",
+    "file": "assets/errors-B6vBSw0f.js",
     "name": "errors",
     "src": "pages/docs/errors.mdx",
     "isDynamicEntry": true,
@@ -2153,7 +2153,7 @@
     ]
   },
   "pages/docs/getting-started.mdx": {
-    "file": "assets/getting-started-CLtcznFa.js",
+    "file": "assets/getting-started-BGtZLCRb.js",
     "name": "getting-started",
     "src": "pages/docs/getting-started.mdx",
     "isDynamicEntry": true,
@@ -2163,7 +2163,7 @@
     ]
   },
   "pages/docs/introduction.mdx": {
-    "file": "assets/introduction-D-2M1V6_.js",
+    "file": "assets/introduction-B4b2S6L0.js",
     "name": "introduction",
     "src": "pages/docs/introduction.mdx",
     "isDynamicEntry": true,
@@ -2173,7 +2173,7 @@
     ]
   },
   "pages/docs/security.mdx": {
-    "file": "assets/security-Sezf7Ii_.js",
+    "file": "assets/security-CazOAYIr.js",
     "name": "security",
     "src": "pages/docs/security.mdx",
     "isDynamicEntry": true,
