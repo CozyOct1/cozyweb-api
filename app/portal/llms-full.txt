@@ -1,0 +1,209 @@
+# CozyWeb API
+
+> Complete documentation for Large Language Models
+
+
+---
+
+## Document: 访问与安全
+
+CozyWeb API 的公开边界、认证和数据原则。
+
+URL: /docs/security
+
+
+# 访问与安全
+
+# 访问与安全
+
+## 公开 JSON 接口
+
+`/health` 和 `/api/*` 只返回经挑选的非敏感信息，可直接通过 HTTPS 读取。它们不接受写操作，也不暴露容器、数据库、文件系统或管理 API。
+
+## 受保护的开发者门户
+
+`/docs/*` 和 `/openapi.json` 继续复用 CozyWeb 现有的 Caddy Basic Auth。认证在反向代理层完成，FastAPI 与 Zudoku 不保存账号密码。
+
+:::caution
+不要把 Basic Auth 密码、SSH 私钥、age 私钥或任何 Token 写入 API 请求、文档或 Git 仓库。
+:::
+
+## 传输安全
+
+- Caddy 是唯一公网 Web 入口。
+- HTTP 自动跳转到 HTTPS。
+- 数据库、Docker API 和 Caddy Admin API 均不公开。
+- 公开 API 保持只读，写接口必须在未来单独设计认证和授权。
+
+
+
+---
+
+## Document: CozyWeb API
+
+CozyWeb Homelab 的轻量、只读开发接口。
+
+URL: /docs/introduction
+
+
+# CozyWeb API
+
+# 使用 CozyWeb API 构建自动化
+
+CozyWeb API 是这套 Homelab 的程序化入口。它以 FastAPI 提供稳定的 JSON 接口，用于读取平台状态、服务目录和建设信息。
+
+:::tip[当前版本]
+API `v1.3.0` · HTTPS · JSON · 只读
+:::
+
+## 核心特性
+
+- **OpenAPI 驱动**：接口文档与 FastAPI 数据模型保持同步。
+- **轻量只读**：不提供修改服务、控制容器或写入数据的能力。
+- **安全分层**：健康检查和 JSON 接口可公开读取，开发者门户受认证保护。
+- **可自动化**：可供监控、脚本、个人工具和后续应用复用。
+
+## 基础地址
+
+```text
+https://api.cozyweb.cloud
+```
+
+## 第一个请求
+
+```bash
+curl --fail --silent https://api.cozyweb.cloud/health
+```
+
+```json
+{"status":"ok"}
+```
+
+[查看快速开始](/docs/getting-started) · [浏览 API Reference](/docs/reference)
+
+
+
+---
+
+## Document: 快速开始
+
+用 cURL、JavaScript 或 Python 读取 CozyWeb API。
+
+URL: /docs/getting-started
+
+
+# 快速开始
+
+# 快速开始
+
+CozyWeb API 使用标准 HTTPS 和 JSON，无需安装专用 SDK。
+
+## cURL
+
+```bash
+curl --fail --silent https://api.cozyweb.cloud/api/status
+```
+
+## JavaScript
+
+```javascript
+const response = await fetch("https://api.cozyweb.cloud/api/status");
+if (!response.ok) throw new Error(`HTTP ${response.status}`);
+const status = await response.json();
+console.log(status.api_version);
+```
+
+## Python
+
+```python
+from urllib.request import urlopen
+import json
+
+with urlopen("https://api.cozyweb.cloud/api/status", timeout=5) as response:
+    status = json.load(response)
+
+print(status["api_version"])
+```
+
+## 接口选择
+
+| 目标 | 接口 |
+|---|---|
+| 只确认 API 是否可用 | `GET /health` |
+| 读取版本、运行时间和统计 | `GET /api/status` |
+| 读取 CozyWeb 服务数据 | `GET /api/services` |
+| 读取建设数据 | `GET /api/projects` |
+| 读取精确 API 版本 | `GET /api/version` |
+
+:::note
+请在客户端设置合理超时。监控请求建议使用 3–5 秒。
+:::
+
+
+
+---
+
+## Document: 响应与错误
+
+CozyWeb API 的 JSON 响应、HTTP 状态码和客户端处理建议。
+
+URL: /docs/errors
+
+
+# 响应与错误
+
+# 响应与错误
+
+## 成功响应
+
+所有业务接口返回 `application/json`。返回结构由 FastAPI 与 Pydantic 模型定义，以 [API Reference](/docs/reference) 为准。
+
+## 常见 HTTP 状态
+
+| 状态码 | 含义 | 建议 |
+|---|---|---|
+| `200` | 请求成功 | 解析 JSON 响应 |
+| `401` | 开发者门户或 OpenAPI 需要认证 | 使用 CozyWeb 网页认证账号 |
+| `404` | 路由不存在 | 检查路径与 API 版本 |
+| `422` | 请求参数校验失败 | 根据响应中的 `detail` 修正参数 |
+| `429` | 请求过于频繁 | 降低频率并指数退避 |
+| `5xx` | 服务端或上游异常 | 稍后重试，持续异常时检查监控 |
+
+## 客户端建议
+
+- 设置连接和读取超时。
+- 只对临时性 `5xx` 和网络错误重试。
+- 不要对 `401`、`404` 或 `422` 无限重试。
+- 不要依赖未在 OpenAPI 中定义的额外字段。
+
+
+
+---
+
+## Document: 版本记录
+
+CozyWeb API 与开发者门户的变更记录。
+
+URL: /docs/changelog
+
+
+# 版本记录
+
+# 版本记录
+
+## 1.3.0 · Zudoku 开发者门户
+
+- 使用 Zudoku 官方开源项目替换自制 API 首页。
+- 开发者门户、OpenAPI Reference 与在线请求示例统一。
+- 保留全部现有 JSON API 路径与响应兼容性。
+- 开发者门户继续复用 Caddy Basic Auth。
+
+## 1.2.1 · 品牌图标
+
+- 为 API 页面增加 favicon 与 Apple Touch Icon。
+
+## 1.2.0 · 状态接口
+
+- 增加平台状态、服务目录、建设数据与版本接口。
+- 提供公开健康检查与 OpenAPI 描述。
+

@@ -1,0 +1,2 @@
+function e(){if(typeof navigator>`u`)return;let e=navigator.userAgent.toLowerCase();if(e.indexOf(`win`)!==-1)return`windows`;if(e.indexOf(`mac`)!==-1)return`apple`;if(e.indexOf(`linux`)!==-1)return`linux`;if(e.indexOf(`x11`)!==-1)return`unix`}function t(){return e()===`apple`}export{t as n,e as t};
+//# sourceMappingURL=os-B--Oxg4F.js.map

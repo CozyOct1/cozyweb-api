@@ -1,0 +1,2 @@
+import{t as e}from"./createLucideIcon-dpyInQuO.js";import{t}from"./jsx-runtime-lTuChwRC.js";var n={name:`loader-circle`,size:24,node:[[`path`,{d:`M21 12a9 9 0 1 1-6.219-8.56`,key:`13zald`}]],aliases:[`loader-2`]};n.node;var r=e(n),i=t(),a=({size:e=16})=>(0,i.jsx)(r,{size:e,className:`animate-spin`});export{r as n,a as t};
+//# sourceMappingURL=Spinner-DhDugmhf.js.map

@@ -1,0 +1,6 @@
+.git
+portal-source/node_modules
+portal-source/dist
+**/__pycache__
+**/.pytest_cache
+*.pyc

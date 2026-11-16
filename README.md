@@ -1,5 +1,7 @@
 # CozyWeb API
 
+FastAPI 只读 JSON API 与 Zudoku 开发者门户。Zudoku 只在本机构建，生产镜像仅包含预渲染静态产物，不运行 Node.js。
+
 CozyWeb Homelab 的轻量只读状态接口和服务仪表盘。
 
 当前版本：`1.2.1`。状态中心、Swagger UI 和 ReDoc 使用同一套本地托管的 CozyWeb API 图标，不依赖外部 favicon 服务。

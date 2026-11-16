@@ -1,0 +1,2215 @@
+{
+  "_AiAssistantMenuItems-CbUCBNac.js": {
+    "file": "assets/AiAssistantMenuItems-CbUCBNac.js",
+    "name": "AiAssistantMenuItems",
+    "imports": [
+      "_jsx-runtime-lTuChwRC.js",
+      "_cn-D0T3A-kS.js",
+      "_dist-DPlyxOyW.js",
+      "_DropdownMenu-B7RHPjD-.js"
+    ]
+  },
+  "_Alert-Cv7-z5I_.js": {
+    "file": "assets/Alert-Cv7-z5I_.js",
+    "name": "Alert",
+    "imports": [
+      "_dist-DPlyxOyW.js",
+      "_cn-D0T3A-kS.js",
+      "_jsx-runtime-lTuChwRC.js"
+    ]
+  },
+  "_AnchorLink-l2-u707K.js": {
+    "file": "assets/AnchorLink-l2-u707K.js",
+    "name": "AnchorLink",
+    "imports": [
+      "_rolldown-runtime-BWaJ3C7D.js",
+      "_lib-CCN5VnO3.js",
+      "_joinUrl-BR8hJ4G7.js",
+      "_react-CaKr0epQ.js",
+      "_ViewportAnchorContext-DheOFnmb.js",
+      "_Separator-CZ_XaviP.js",
+      "_Tooltip-Ckp1Az76.js",
+      "_dist-Dqijgka-.js",
+      "_cn-D0T3A-kS.js",
+      "_utils-DL-w7FsW.js",
+      "_jsx-runtime-lTuChwRC.js",
+      "_es-DgAtWTG-.js",
+      "_util-CauXilBV.js",
+      "_Button-CvKkpWMl.js",
+      "_Input-BXr3CIpz.js",
+      "_x-BzTOOY-L.js",
+      "_InputGroup-B1-qj4VM.js",
+      "_preload-helper-CRzLMJPS.js"
+    ],
+    "dynamicImports": [
+      "node_modules/zudoku/src/lib/util/hastToJsx.tsx"
+    ]
+  },
+  "_ApiHeader-ouLDhJW3.js": {
+    "file": "assets/ApiHeader-ouLDhJW3.js",
+    "name": "ApiHeader",
+    "imports": [
+      "_joinUrl-BR8hJ4G7.js",
+      "_lib-CCN5VnO3.js",
+      "_utils-DL-w7FsW.js",
+      "_jsx-runtime-lTuChwRC.js",
+      "_copy-souHI26G.js",
+      "_chevron-down-Df01jMdb.js",
+      "_Select-DHN4R70C.js",
+      "_openapi-BPwZCJkS.js",
+      "_ViewportAnchorContext-DheOFnmb.js",
+      "_Button-CvKkpWMl.js",
+      "_Heading-BIbGL12N.js",
+      "_useCopyToClipboard-ApE8n7o4.js",
+      "_DropdownMenu-B7RHPjD-.js",
+      "_AiAssistantMenuItems-CbUCBNac.js"
+    ]
+  },
+  "_Badge-DZvm_1cj.js": {
+    "file": "assets/Badge-DZvm_1cj.js",
+    "name": "Badge",
+    "imports": [
+      "_jsx-runtime-lTuChwRC.js",
+      "_createLucideIcon-dpyInQuO.js",
+      "_Button-CvKkpWMl.js",
+      "_cn-D0T3A-kS.js",
+      "_dist-DPlyxOyW.js"
+    ]
+  },
+  "_Button-CvKkpWMl.js": {
+    "file": "assets/Button-CvKkpWMl.js",
+    "name": "Button",
+    "imports": [
+      "_rolldown-runtime-BWaJ3C7D.js",
+      "_react-CaKr0epQ.js",
+      "_dist-DPlyxOyW.js",
+      "_cn-D0T3A-kS.js",
+      "_jsx-runtime-lTuChwRC.js"
+    ]
+  },
+  "_Callout-CGOv-__5.js": {
+    "file": "assets/Callout-CGOv-__5.js",
+    "name": "Callout",
+    "imports": [
+      "_rolldown-runtime-BWaJ3C7D.js",
+      "_createLucideIcon-dpyInQuO.js",
+      "_Badge-DZvm_1cj.js",
+      "_lock-Bhwowgbp.js",
+      "_settings-DZye0CGL.js",
+      "_react-CaKr0epQ.js",
+      "_cn-D0T3A-kS.js",
+      "_jsx-runtime-lTuChwRC.js"
+    ]
+  },
+  "_Card-Cphw1uiE.js": {
+    "file": "assets/Card-Cphw1uiE.js",
+    "name": "Card",
+    "imports": [
+      "_cn-D0T3A-kS.js",
+      "_jsx-runtime-lTuChwRC.js"
+    ]
+  },
+  "_ClientOnly-s5RVTfn7.js": {
+    "file": "assets/ClientOnly-s5RVTfn7.js",
+    "name": "ClientOnly",
+    "imports": [
+      "_rolldown-runtime-BWaJ3C7D.js",
+      "_react-CaKr0epQ.js"
+    ]
+  },
+  "_CodeBlock-C1vLS6VD.js": {
+    "file": "assets/CodeBlock-C1vLS6VD.js",
+    "name": "CodeBlock",
+    "imports": [
+      "_rolldown-runtime-BWaJ3C7D.js",
+      "_copy-souHI26G.js",
+      "_react-CaKr0epQ.js",
+      "_jsx-runtime-lTuChwRC.js",
+      "_preload-helper-CRzLMJPS.js",
+      "_cn-D0T3A-kS.js",
+      "_useCopyToClipboard-ApE8n7o4.js"
+    ],
+    "dynamicImports": [
+      "node_modules/zudoku/src/lib/assets/language-icons/typescript.tsx",
+      "node_modules/zudoku/src/lib/assets/language-icons/javascript.tsx",
+      "node_modules/zudoku/src/lib/assets/language-icons/react.tsx",
+      "node_modules/zudoku/src/lib/assets/language-icons/markdown.tsx",
+      "node_modules/zudoku/src/lib/assets/language-icons/mdx.tsx",
+      "node_modules/zudoku/src/lib/assets/language-icons/java.tsx",
+      "node_modules/zudoku/src/lib/assets/language-icons/json.tsx",
+      "node_modules/zudoku/src/lib/assets/language-icons/yaml.tsx",
+      "node_modules/zudoku/src/lib/assets/language-icons/toml.tsx",
+      "node_modules/zudoku/src/lib/assets/language-icons/shell.tsx",
+      "node_modules/zudoku/src/lib/assets/language-icons/python.tsx",
+      "node_modules/zudoku/src/lib/assets/language-icons/pnpm.tsx",
+      "node_modules/zudoku/src/lib/assets/language-icons/npm.tsx",
+      "node_modules/zudoku/src/lib/assets/language-icons/yarn.tsx",
+      "node_modules/zudoku/src/lib/assets/language-icons/bun.tsx",
+      "node_modules/zudoku/src/lib/assets/language-icons/csharp.tsx",
+      "node_modules/zudoku/src/lib/assets/language-icons/rust.tsx",
+      "node_modules/zudoku/src/lib/assets/language-icons/ruby.tsx",
+      "node_modules/zudoku/src/lib/assets/language-icons/php.tsx",
+      "node_modules/zudoku/src/lib/assets/language-icons/html.tsx",
+      "node_modules/zudoku/src/lib/assets/language-icons/css.tsx",
+      "node_modules/zudoku/src/lib/assets/language-icons/objectivec.tsx",
+      "node_modules/zudoku/src/lib/assets/language-icons/swift.tsx",
+      "node_modules/zudoku/src/lib/assets/language-icons/go.tsx",
+      "node_modules/zudoku/src/lib/assets/language-icons/xml.tsx",
+      "node_modules/zudoku/src/lib/assets/language-icons/kotlin.tsx",
+      "node_modules/zudoku/src/lib/assets/language-icons/graphql.tsx",
+      "node_modules/zudoku/src/lib/assets/language-icons/zig.tsx",
+      "node_modules/zudoku/src/lib/assets/language-icons/scala.tsx",
+      "node_modules/zudoku/src/lib/assets/language-icons/dart.tsx",
+      "node_modules/zudoku/src/lib/assets/language-icons/ocaml.tsx",
+      "node_modules/zudoku/src/lib/assets/language-icons/c.tsx",
+      "node_modules/zudoku/src/lib/assets/language-icons/cpp.tsx",
+      "node_modules/zudoku/src/lib/assets/language-icons/commonlisp.tsx",
+      "node_modules/zudoku/src/lib/assets/language-icons/elixir.tsx",
+      "node_modules/zudoku/src/lib/assets/language-icons/powershell.tsx"
+    ]
+  },
+  "_CodeTabPanel-C5xyVcYF.js": {
+    "file": "assets/CodeTabPanel-C5xyVcYF.js",
+    "name": "CodeTabPanel"
+  },
+  "_Collapsible-BfeQh5W_.js": {
+    "file": "assets/Collapsible-BfeQh5W_.js",
+    "name": "Collapsible",
+    "imports": [
+      "_dist-Dqijgka-.js",
+      "_jsx-runtime-lTuChwRC.js"
+    ]
+  },
+  "_Combination-ChcetCwg.js": {
+    "file": "assets/Combination-ChcetCwg.js",
+    "name": "Combination",
+    "imports": [
+      "_rolldown-runtime-BWaJ3C7D.js",
+      "_react-CaKr0epQ.js",
+      "_dist-CvG6Cra-.js",
+      "_jsx-runtime-lTuChwRC.js",
+      "_Button-CvKkpWMl.js"
+    ]
+  },
+  "_Command-C-Iv33jt.js": {
+    "file": "assets/Command-C-Iv33jt.js",
+    "name": "Command",
+    "imports": [
+      "_rolldown-runtime-BWaJ3C7D.js",
+      "_dist-SvmlFT7T.js",
+      "_react-CaKr0epQ.js",
+      "_dist-CvG6Cra-.js",
+      "_Button-CvKkpWMl.js",
+      "_Input-BXr3CIpz.js",
+      "_Dialog-n2MvzU6o.js",
+      "_cn-D0T3A-kS.js",
+      "_jsx-runtime-lTuChwRC.js"
+    ]
+  },
+  "_DeveloperHint-D4E_S6lb.js": {
+    "file": "assets/DeveloperHint-D4E_S6lb.js",
+    "name": "DeveloperHint",
+    "imports": [
+      "_rolldown-runtime-BWaJ3C7D.js",
+      "_react-CaKr0epQ.js",
+      "_jsx-runtime-lTuChwRC.js",
+      "_preload-helper-CRzLMJPS.js"
+    ],
+    "dynamicImports": [
+      "node_modules/zudoku/src/lib/components/Markdown.tsx"
+    ]
+  },
+  "_Dialog-n2MvzU6o.js": {
+    "file": "assets/Dialog-n2MvzU6o.js",
+    "name": "Dialog",
+    "imports": [
+      "_dist-SvmlFT7T.js",
+      "_createLucideIcon-dpyInQuO.js",
+      "_x-BzTOOY-L.js",
+      "_cn-D0T3A-kS.js",
+      "_jsx-runtime-lTuChwRC.js"
+    ]
+  },
+  "_Drawer-PZGv9SF3.js": {
+    "file": "assets/Drawer-PZGv9SF3.js",
+    "name": "Drawer",
+    "imports": [
+      "_rolldown-runtime-BWaJ3C7D.js",
+      "_react-CaKr0epQ.js",
+      "_dist-SvmlFT7T.js",
+      "_cn-D0T3A-kS.js",
+      "_jsx-runtime-lTuChwRC.js"
+    ]
+  },
+  "_DropdownMenu-B7RHPjD-.js": {
+    "file": "assets/DropdownMenu-B7RHPjD-.js",
+    "name": "DropdownMenu",
+    "imports": [
+      "_rolldown-runtime-BWaJ3C7D.js",
+      "_react-CaKr0epQ.js",
+      "_dist-CvG6Cra-.js",
+      "_Button-CvKkpWMl.js",
+      "_dist-Dw10BHtK.js",
+      "_Combination-ChcetCwg.js",
+      "_dist-B4NlQVlN.js",
+      "_jsx-runtime-lTuChwRC.js",
+      "_util-CauXilBV.js",
+      "_cn-D0T3A-kS.js"
+    ]
+  },
+  "_Heading-BIbGL12N.js": {
+    "file": "assets/Heading-BIbGL12N.js",
+    "name": "Heading",
+    "imports": [
+      "_jsx-runtime-lTuChwRC.js",
+      "_ViewportAnchorContext-DheOFnmb.js",
+      "_link-CLekl2g_.js",
+      "_dist-DPlyxOyW.js"
+    ]
+  },
+  "_InlineCode-BuF3KTt6.js": {
+    "file": "assets/InlineCode-BuF3KTt6.js",
+    "name": "InlineCode",
+    "imports": [
+      "_cn-D0T3A-kS.js",
+      "_jsx-runtime-lTuChwRC.js"
+    ]
+  },
+  "_Input-BXr3CIpz.js": {
+    "file": "assets/Input-BXr3CIpz.js",
+    "name": "Input",
+    "imports": [
+      "_rolldown-runtime-BWaJ3C7D.js",
+      "_react-CaKr0epQ.js",
+      "_jsx-runtime-lTuChwRC.js",
+      "_createLucideIcon-dpyInQuO.js",
+      "_cn-D0T3A-kS.js"
+    ]
+  },
+  "_InputGroup-B1-qj4VM.js": {
+    "file": "assets/InputGroup-B1-qj4VM.js",
+    "name": "InputGroup",
+    "imports": [
+      "_dist-DPlyxOyW.js",
+      "_cn-D0T3A-kS.js",
+      "_Button-CvKkpWMl.js",
+      "_Input-BXr3CIpz.js",
+      "_jsx-runtime-lTuChwRC.js"
+    ]
+  },
+  "_Item-C4zoQb5v.js": {
+    "file": "assets/Item-C4zoQb5v.js",
+    "name": "Item",
+    "imports": [
+      "_Button-CvKkpWMl.js",
+      "_dist-DPlyxOyW.js",
+      "_cn-D0T3A-kS.js",
+      "_Separator-CZ_XaviP.js",
+      "_jsx-runtime-lTuChwRC.js"
+    ]
+  },
+  "_Kbd-DEXG_-2h.js": {
+    "file": "assets/Kbd-DEXG_-2h.js",
+    "name": "Kbd",
+    "imports": [
+      "_util-CauXilBV.js",
+      "_jsx-runtime-lTuChwRC.js"
+    ]
+  },
+  "_Markdown-Dr1CPpR2.js": {
+    "file": "assets/Markdown-Dr1CPpR2.js",
+    "name": "Markdown",
+    "imports": [
+      "_rolldown-runtime-BWaJ3C7D.js",
+      "_lib-BttBLMlh.js",
+      "_react-CaKr0epQ.js",
+      "_lib-C6sZ7wlx.js",
+      "_jsx-runtime-lTuChwRC.js",
+      "_shiki-Bygh9aXi.js",
+      "_useHighlighter-DZt6vfdU.js",
+      "_utils-DL-w7FsW.js",
+      "_Typography-CWhGWm1z.js"
+    ]
+  },
+  "_Pagination-Dbhq7ncy.js": {
+    "file": "assets/Pagination-Dbhq7ncy.js",
+    "name": "Pagination",
+    "imports": [
+      "_createLucideIcon-dpyInQuO.js",
+      "_lib-CCN5VnO3.js",
+      "_cn-D0T3A-kS.js",
+      "_Button-CvKkpWMl.js",
+      "_jsx-runtime-lTuChwRC.js"
+    ]
+  },
+  "_PlaygroundDialog-oCZ_2cOK.js": {
+    "file": "assets/PlaygroundDialog-oCZ_2cOK.js",
+    "name": "PlaygroundDialog",
+    "imports": [
+      "_rolldown-runtime-BWaJ3C7D.js",
+      "_util-CauXilBV.js",
+      "_createLucideIcon-dpyInQuO.js",
+      "_react-CaKr0epQ.js",
+      "_dist-Dqijgka-.js",
+      "_Button-CvKkpWMl.js",
+      "_Dialog-n2MvzU6o.js",
+      "_react-nprogress.esm-srqI5fde.js",
+      "_useBaseQuery-CseEOX8P.js",
+      "_mutation-CETZUjvD.js",
+      "_copy-souHI26G.js",
+      "_Collapsible-BfeQh5W_.js",
+      "_Select-DHN4R70C.js",
+      "_Tooltip-Ckp1Az76.js",
+      "_utils-DL-w7FsW.js",
+      "_settings-DZye0CGL.js",
+      "_securityCredentialsStore-C3j-LI4G.js",
+      "_dist-CvG6Cra-.js",
+      "_jsx-runtime-lTuChwRC.js",
+      "_dist-DPlyxOyW.js",
+      "_cn-D0T3A-kS.js",
+      "_dist-Dw10BHtK.js",
+      "_dist-B4NlQVlN.js",
+      "_state-CB0rTJkt.js",
+      "_useCopyToClipboard-ApE8n7o4.js",
+      "_key-round-2kGuLlJG.js",
+      "_lock-Bhwowgbp.js",
+      "_log-out-B_KVu_nt.js",
+      "_shield-check-DrlozBFE.js",
+      "_Markdown-Dr1CPpR2.js",
+      "_Input-BXr3CIpz.js",
+      "_chevron-down-Df01jMdb.js",
+      "_link-CLekl2g_.js",
+      "_x-BzTOOY-L.js",
+      "_DropdownMenu-B7RHPjD-.js",
+      "_fileUtils-DThxZXuU.js",
+      "_Popover-rIkv0M7c.js",
+      "_Command-C-Iv33jt.js",
+      "_Card-Cphw1uiE.js",
+      "_dist-BafX0xnG.js",
+      "_Spinner-DhDugmhf.js",
+      "_Alert-Cv7-z5I_.js",
+      "_useQuery-DWj9z9-K.js",
+      "_SyntaxHighlight-DbFwEl8V.js"
+    ]
+  },
+  "_Popover-rIkv0M7c.js": {
+    "file": "assets/Popover-rIkv0M7c.js",
+    "name": "Popover",
+    "imports": [
+      "_rolldown-runtime-BWaJ3C7D.js",
+      "_react-CaKr0epQ.js",
+      "_dist-CvG6Cra-.js",
+      "_Button-CvKkpWMl.js",
+      "_Combination-ChcetCwg.js",
+      "_dist-B4NlQVlN.js",
+      "_jsx-runtime-lTuChwRC.js",
+      "_cn-D0T3A-kS.js"
+    ]
+  },
+  "_PoweredByZudoku-COvUwUVF.js": {
+    "file": "assets/PoweredByZudoku-COvUwUVF.js",
+    "name": "PoweredByZudoku",
+    "imports": [
+      "_jsx-runtime-lTuChwRC.js",
+      "_createLucideIcon-dpyInQuO.js",
+      "_util-CauXilBV.js",
+      "_cn-D0T3A-kS.js",
+      "_ClientOnly-s5RVTfn7.js",
+      "_dist-BafX0xnG.js"
+    ]
+  },
+  "_RouteGuard-8LCf5kgV.js": {
+    "file": "assets/RouteGuard-8LCf5kgV.js",
+    "name": "RouteGuard",
+    "imports": [
+      "_rolldown-runtime-BWaJ3C7D.js",
+      "_dist-BUwp88WZ.js",
+      "_react-CaKr0epQ.js",
+      "_components-BKEiKLyp.js",
+      "_joinUrl-BR8hJ4G7.js",
+      "_Button-CvKkpWMl.js",
+      "_Dialog-n2MvzU6o.js",
+      "_dist-Dqijgka-.js",
+      "_utils-DL-w7FsW.js",
+      "_Tooltip-Ckp1Az76.js",
+      "_cn-D0T3A-kS.js",
+      "_AnchorLink-l2-u707K.js",
+      "_ViewportAnchorContext-DheOFnmb.js",
+      "_Slot-j7aPb4fk.js",
+      "_jsx-runtime-lTuChwRC.js",
+      "_log-out-B_KVu_nt.js",
+      "_lib-CCN5VnO3.js",
+      "_PoweredByZudoku-COvUwUVF.js",
+      "_DropdownMenu-B7RHPjD-.js",
+      "_createLucideIcon-dpyInQuO.js",
+      "_dist-CvG6Cra-.js",
+      "_dist-Dw10BHtK.js",
+      "_Combination-ChcetCwg.js",
+      "_util-CauXilBV.js",
+      "_dist-DPlyxOyW.js",
+      "_chevron-down-Df01jMdb.js",
+      "_react-nprogress.esm-srqI5fde.js",
+      "_preload-helper-CRzLMJPS.js",
+      "_Input-BXr3CIpz.js",
+      "_os-B--Oxg4F.js",
+      "_ClientOnly-s5RVTfn7.js",
+      "_es-DgAtWTG-.js",
+      "_Separator-CZ_XaviP.js",
+      "_useNavigationFrame-DtcfNB1q.js",
+      "_sidebarStore-bm89Fpbl.js",
+      "_Spinner-DhDugmhf.js",
+      "_invariant-Btg-HG37.js"
+    ],
+    "dynamicImports": [
+      "node_modules/zudoku/src/lib/components/MobileTopNavigationDrawer.tsx",
+      "node_modules/zudoku/src/lib/components/navigation/MobileNavigationDrawer.tsx"
+    ]
+  },
+  "_SchemaView-DapnVM8o.js": {
+    "file": "assets/SchemaView-DapnVM8o.js",
+    "name": "SchemaView",
+    "imports": [
+      "_rolldown-runtime-BWaJ3C7D.js",
+      "_fileUtils-DThxZXuU.js",
+      "_Badge-DZvm_1cj.js",
+      "_react-CaKr0epQ.js",
+      "_cn-D0T3A-kS.js",
+      "_jsx-runtime-lTuChwRC.js",
+      "_Item-C4zoQb5v.js",
+      "_Markdown-Dr1CPpR2.js",
+      "_Button-CvKkpWMl.js",
+      "_chevron-down-Df01jMdb.js",
+      "_Select-DHN4R70C.js",
+      "_createLucideIcon-dpyInQuO.js",
+      "_InlineCode-BuF3KTt6.js",
+      "_lib-CCN5VnO3.js",
+      "_slugify-bXvLWs_E.js",
+      "_constants-DezTRlnT.js",
+      "_dist-Dqijgka-.js"
+    ]
+  },
+  "_Select-DHN4R70C.js": {
+    "file": "assets/Select-DHN4R70C.js",
+    "name": "Select",
+    "imports": [
+      "_rolldown-runtime-BWaJ3C7D.js",
+      "_react-CaKr0epQ.js",
+      "_dist-CvG6Cra-.js",
+      "_jsx-runtime-lTuChwRC.js",
+      "_createLucideIcon-dpyInQuO.js",
+      "_copy-souHI26G.js",
+      "_chevron-down-Df01jMdb.js",
+      "_util-CauXilBV.js",
+      "_Button-CvKkpWMl.js",
+      "_Combination-ChcetCwg.js",
+      "_dist-B4NlQVlN.js",
+      "_dist-Dw10BHtK.js"
+    ]
+  },
+  "_Separator-CZ_XaviP.js": {
+    "file": "assets/Separator-CZ_XaviP.js",
+    "name": "Separator",
+    "imports": [
+      "_rolldown-runtime-BWaJ3C7D.js",
+      "_react-CaKr0epQ.js",
+      "_dist-CvG6Cra-.js",
+      "_jsx-runtime-lTuChwRC.js",
+      "_cn-D0T3A-kS.js"
+    ]
+  },
+  "_Slot-j7aPb4fk.js": {
+    "file": "assets/Slot-j7aPb4fk.js",
+    "name": "Slot",
+    "imports": [
+      "_rolldown-runtime-BWaJ3C7D.js",
+      "_react-CaKr0epQ.js",
+      "_utils-DL-w7FsW.js",
+      "_joinUrl-BR8hJ4G7.js",
+      "_lib-CCN5VnO3.js",
+      "_jsx-runtime-lTuChwRC.js"
+    ]
+  },
+  "_Spinner-DhDugmhf.js": {
+    "file": "assets/Spinner-DhDugmhf.js",
+    "name": "Spinner",
+    "imports": [
+      "_createLucideIcon-dpyInQuO.js",
+      "_jsx-runtime-lTuChwRC.js"
+    ]
+  },
+  "_SyntaxHighlight-DbFwEl8V.js": {
+    "file": "assets/SyntaxHighlight-DbFwEl8V.js",
+    "name": "SyntaxHighlight",
+    "imports": [
+      "_rolldown-runtime-BWaJ3C7D.js",
+      "_react-CaKr0epQ.js",
+      "_utils-DL-w7FsW.js",
+      "_useHighlighter-DZt6vfdU.js",
+      "_shiki-Bygh9aXi.js",
+      "_CodeBlock-C1vLS6VD.js",
+      "_copy-souHI26G.js",
+      "_cn-D0T3A-kS.js",
+      "_Button-CvKkpWMl.js",
+      "_jsx-runtime-lTuChwRC.js"
+    ]
+  },
+  "_Toc-CNeotYTh.js": {
+    "file": "assets/Toc-CNeotYTh.js",
+    "name": "Toc",
+    "imports": [
+      "_rolldown-runtime-BWaJ3C7D.js",
+      "_createLucideIcon-dpyInQuO.js",
+      "_react-CaKr0epQ.js",
+      "_cn-D0T3A-kS.js",
+      "_AnchorLink-l2-u707K.js",
+      "_ViewportAnchorContext-DheOFnmb.js",
+      "_InlineCode-BuF3KTt6.js",
+      "_jsx-runtime-lTuChwRC.js",
+      "_preload-helper-CRzLMJPS.js"
+    ],
+    "dynamicImports": [
+      "node_modules/zudoku/src/lib/util/hastToJsx.tsx"
+    ]
+  },
+  "_Tooltip-Ckp1Az76.js": {
+    "file": "assets/Tooltip-Ckp1Az76.js",
+    "name": "Tooltip",
+    "imports": [
+      "_rolldown-runtime-BWaJ3C7D.js",
+      "_react-CaKr0epQ.js",
+      "_dist-CvG6Cra-.js",
+      "_Button-CvKkpWMl.js",
+      "_Combination-ChcetCwg.js",
+      "_dist-B4NlQVlN.js",
+      "_util-CauXilBV.js",
+      "_jsx-runtime-lTuChwRC.js"
+    ]
+  },
+  "_Typography-CWhGWm1z.js": {
+    "file": "assets/Typography-CWhGWm1z.js",
+    "name": "Typography",
+    "imports": [
+      "_cn-D0T3A-kS.js",
+      "_jsx-runtime-lTuChwRC.js"
+    ]
+  },
+  "_ViewportAnchorContext-DheOFnmb.js": {
+    "file": "assets/ViewportAnchorContext-DheOFnmb.js",
+    "name": "ViewportAnchorContext",
+    "imports": [
+      "_rolldown-runtime-BWaJ3C7D.js",
+      "_react-CaKr0epQ.js",
+      "_jsx-runtime-lTuChwRC.js",
+      "_createLucideIcon-dpyInQuO.js"
+    ]
+  },
+  "__vite-optional-peer-dep:mermaid:zudoku": {
+    "file": "assets/__vite-optional-peer-dep_mermaid_zudoku-C1eAoAj0.js",
+    "name": "__vite-optional-peer-dep_mermaid_zudoku",
+    "src": "__vite-optional-peer-dep:mermaid:zudoku",
+    "isDynamicEntry": true
+  },
+  "_chevron-down-Df01jMdb.js": {
+    "file": "assets/chevron-down-Df01jMdb.js",
+    "name": "chevron-down",
+    "imports": [
+      "_createLucideIcon-dpyInQuO.js"
+    ]
+  },
+  "_cn-D0T3A-kS.js": {
+    "file": "assets/cn-D0T3A-kS.js",
+    "name": "cn"
+  },
+  "_components-BKEiKLyp.js": {
+    "file": "assets/components-BKEiKLyp.js",
+    "name": "components",
+    "imports": [
+      "_rolldown-runtime-BWaJ3C7D.js",
+      "_joinUrl-BR8hJ4G7.js",
+      "_react-CaKr0epQ.js"
+    ]
+  },
+  "_constants-DezTRlnT.js": {
+    "file": "assets/constants-DezTRlnT.js",
+    "name": "constants"
+  },
+  "_copy-souHI26G.js": {
+    "file": "assets/copy-souHI26G.js",
+    "name": "copy",
+    "imports": [
+      "_createLucideIcon-dpyInQuO.js"
+    ]
+  },
+  "_createLucideIcon-dpyInQuO.js": {
+    "file": "assets/createLucideIcon-dpyInQuO.js",
+    "name": "createLucideIcon",
+    "imports": [
+      "_rolldown-runtime-BWaJ3C7D.js",
+      "_react-CaKr0epQ.js"
+    ]
+  },
+  "_css-BGIxQoYs.js": {
+    "file": "assets/css-BGIxQoYs.js",
+    "name": "css"
+  },
+  "_dist-B4NlQVlN.js": {
+    "file": "assets/dist-B4NlQVlN.js",
+    "name": "dist",
+    "imports": [
+      "_rolldown-runtime-BWaJ3C7D.js",
+      "_react-CaKr0epQ.js",
+      "_dist-CvG6Cra-.js",
+      "_jsx-runtime-lTuChwRC.js",
+      "_Button-CvKkpWMl.js"
+    ]
+  },
+  "_dist-BUwp88WZ.js": {
+    "file": "assets/dist-BUwp88WZ.js",
+    "name": "dist",
+    "imports": [
+      "_rolldown-runtime-BWaJ3C7D.js",
+      "_react-CaKr0epQ.js"
+    ]
+  },
+  "_dist-BafX0xnG.js": {
+    "file": "assets/dist-BafX0xnG.js",
+    "name": "dist",
+    "imports": [
+      "_rolldown-runtime-BWaJ3C7D.js",
+      "_react-CaKr0epQ.js"
+    ]
+  },
+  "_dist-CvG6Cra-.js": {
+    "file": "assets/dist-CvG6Cra-.js",
+    "name": "dist",
+    "imports": [
+      "_rolldown-runtime-BWaJ3C7D.js",
+      "_react-CaKr0epQ.js",
+      "_jsx-runtime-lTuChwRC.js",
+      "_Button-CvKkpWMl.js"
+    ]
+  },
+  "_dist-DPlyxOyW.js": {
+    "file": "assets/dist-DPlyxOyW.js",
+    "name": "dist",
+    "imports": [
+      "_cn-D0T3A-kS.js"
+    ]
+  },
+  "_dist-Dqijgka-.js": {
+    "file": "assets/dist-Dqijgka-.js",
+    "name": "dist",
+    "imports": [
+      "_rolldown-runtime-BWaJ3C7D.js",
+      "_react-CaKr0epQ.js",
+      "_dist-CvG6Cra-.js",
+      "_joinUrl-BR8hJ4G7.js",
+      "_utils-DL-w7FsW.js",
+      "_jsx-runtime-lTuChwRC.js",
+      "_useQuery-DWj9z9-K.js",
+      "_Button-CvKkpWMl.js"
+    ]
+  },
+  "_dist-Dw10BHtK.js": {
+    "file": "assets/dist-Dw10BHtK.js",
+    "name": "dist",
+    "imports": [
+      "_rolldown-runtime-BWaJ3C7D.js",
+      "_react-CaKr0epQ.js",
+      "_dist-CvG6Cra-.js",
+      "_Button-CvKkpWMl.js",
+      "_jsx-runtime-lTuChwRC.js"
+    ]
+  },
+  "_dist-SvmlFT7T.js": {
+    "file": "assets/dist-SvmlFT7T.js",
+    "name": "dist",
+    "imports": [
+      "_rolldown-runtime-BWaJ3C7D.js",
+      "_react-CaKr0epQ.js",
+      "_dist-CvG6Cra-.js",
+      "_Button-CvKkpWMl.js",
+      "_Combination-ChcetCwg.js",
+      "_jsx-runtime-lTuChwRC.js"
+    ]
+  },
+  "_dist-yFRPhZ-K.js": {
+    "file": "assets/dist-yFRPhZ-K.js",
+    "name": "dist",
+    "imports": [
+      "_rolldown-runtime-BWaJ3C7D.js",
+      "_react-CaKr0epQ.js",
+      "_dist-CvG6Cra-.js",
+      "_dist-Dw10BHtK.js",
+      "_jsx-runtime-lTuChwRC.js"
+    ]
+  },
+  "_es-DgAtWTG-.js": {
+    "file": "assets/es-DgAtWTG-.js",
+    "name": "es"
+  },
+  "_fileUtils-DThxZXuU.js": {
+    "file": "assets/fileUtils-DThxZXuU.js",
+    "name": "fileUtils",
+    "imports": [
+      "_createLucideIcon-dpyInQuO.js"
+    ]
+  },
+  "_invariant-Btg-HG37.js": {
+    "file": "assets/invariant-Btg-HG37.js",
+    "name": "invariant"
+  },
+  "_is-svg-component-CnZ--YPq.js": {
+    "file": "assets/is-svg-component-CnZ--YPq.js",
+    "name": "is-svg-component"
+  },
+  "_java-BtIQNnN0.js": {
+    "file": "assets/java-BtIQNnN0.js",
+    "name": "java"
+  },
+  "_javascript-BzbQS41l.js": {
+    "file": "assets/javascript-BzbQS41l.js",
+    "name": "javascript"
+  },
+  "_joinUrl-BR8hJ4G7.js": {
+    "file": "assets/joinUrl-BR8hJ4G7.js",
+    "name": "joinUrl",
+    "imports": [
+      "_rolldown-runtime-BWaJ3C7D.js",
+      "_react-CaKr0epQ.js",
+      "_useBaseQuery-CseEOX8P.js"
+    ]
+  },
+  "_jsx-D3KKoC5L.js": {
+    "file": "assets/jsx-D3KKoC5L.js",
+    "name": "jsx"
+  },
+  "_jsx-runtime-lTuChwRC.js": {
+    "file": "assets/jsx-runtime-lTuChwRC.js",
+    "name": "jsx-runtime",
+    "imports": [
+      "_rolldown-runtime-BWaJ3C7D.js"
+    ]
+  },
+  "_key-round-2kGuLlJG.js": {
+    "file": "assets/key-round-2kGuLlJG.js",
+    "name": "key-round",
+    "imports": [
+      "_createLucideIcon-dpyInQuO.js"
+    ]
+  },
+  "_lib-BttBLMlh.js": {
+    "file": "assets/lib-BttBLMlh.js",
+    "name": "lib",
+    "imports": [
+      "_rolldown-runtime-BWaJ3C7D.js",
+      "_react-CaKr0epQ.js"
+    ]
+  },
+  "_lib-C6sZ7wlx.js": {
+    "file": "assets/lib-C6sZ7wlx.js",
+    "name": "lib",
+    "imports": [
+      "_rolldown-runtime-BWaJ3C7D.js"
+    ]
+  },
+  "_lib-CCN5VnO3.js": {
+    "file": "assets/lib-CCN5VnO3.js",
+    "name": "lib",
+    "imports": [
+      "_rolldown-runtime-BWaJ3C7D.js",
+      "_joinUrl-BR8hJ4G7.js",
+      "_components-BKEiKLyp.js",
+      "_react-CaKr0epQ.js"
+    ]
+  },
+  "_link-CLekl2g_.js": {
+    "file": "assets/link-CLekl2g_.js",
+    "name": "link",
+    "imports": [
+      "_createLucideIcon-dpyInQuO.js"
+    ]
+  },
+  "_loadGraphiQLFromCdn-C73zODRH.js": {
+    "file": "assets/loadGraphiQLFromCdn-C73zODRH.js",
+    "name": "loadGraphiQLFromCdn",
+    "imports": [
+      "_invariant-Btg-HG37.js"
+    ]
+  },
+  "_lock-Bhwowgbp.js": {
+    "file": "assets/lock-Bhwowgbp.js",
+    "name": "lock",
+    "imports": [
+      "_createLucideIcon-dpyInQuO.js"
+    ]
+  },
+  "_log-out-B_KVu_nt.js": {
+    "file": "assets/log-out-B_KVu_nt.js",
+    "name": "log-out",
+    "imports": [
+      "_createLucideIcon-dpyInQuO.js"
+    ]
+  },
+  "_mutation-CETZUjvD.js": {
+    "file": "assets/mutation-CETZUjvD.js",
+    "name": "mutation",
+    "imports": [
+      "_useBaseQuery-CseEOX8P.js"
+    ]
+  },
+  "_openapi-BPwZCJkS.js": {
+    "file": "assets/openapi-BPwZCJkS.js",
+    "name": "openapi",
+    "imports": [
+      "_rolldown-runtime-BWaJ3C7D.js",
+      "_createLucideIcon-dpyInQuO.js",
+      "_react-CaKr0epQ.js",
+      "_joinUrl-BR8hJ4G7.js",
+      "_Button-CvKkpWMl.js",
+      "_invariant-Btg-HG37.js",
+      "_preload-helper-CRzLMJPS.js",
+      "_jsx-runtime-lTuChwRC.js",
+      "_components-BKEiKLyp.js"
+    ],
+    "dynamicImports": [
+      "node_modules/zudoku/src/lib/plugins/openapi/client/createServer.ts",
+      "node_modules/zudoku/src/lib/plugins/openapi/OasProvider.tsx",
+      "node_modules/zudoku/src/lib/plugins/openapi/OperationList.tsx",
+      "node_modules/zudoku/src/lib/plugins/openapi/SchemaList.tsx",
+      "node_modules/zudoku/src/lib/plugins/openapi/SchemaInfo.tsx",
+      "node_modules/zudoku/src/lib/plugins/openapi/McpCatalog.tsx",
+      "node_modules/zudoku/src/lib/plugins/openapi/playground/PlaygroundDialog.tsx"
+    ]
+  },
+  "_os-B--Oxg4F.js": {
+    "file": "assets/os-B--Oxg4F.js",
+    "name": "os"
+  },
+  "_preload-helper-CRzLMJPS.js": {
+    "file": "assets/preload-helper-CRzLMJPS.js",
+    "name": "preload-helper"
+  },
+  "_react-CaKr0epQ.js": {
+    "file": "assets/react-CaKr0epQ.js",
+    "name": "react",
+    "imports": [
+      "_rolldown-runtime-BWaJ3C7D.js"
+    ]
+  },
+  "_react-error-boundary-CqpEkS0D.js": {
+    "file": "assets/react-error-boundary-CqpEkS0D.js",
+    "name": "react-error-boundary",
+    "imports": [
+      "_rolldown-runtime-BWaJ3C7D.js",
+      "_react-CaKr0epQ.js"
+    ]
+  },
+  "_react-nprogress.esm-srqI5fde.js": {
+    "file": "assets/react-nprogress.esm-srqI5fde.js",
+    "name": "react-nprogress.esm",
+    "imports": [
+      "_rolldown-runtime-BWaJ3C7D.js",
+      "_react-CaKr0epQ.js",
+      "_jsx-runtime-lTuChwRC.js"
+    ]
+  },
+  "_rolldown-runtime-BWaJ3C7D.js": {
+    "file": "assets/rolldown-runtime-BWaJ3C7D.js",
+    "name": "rolldown-runtime"
+  },
+  "_sanitizeMarkdownForMetatag-VnXtXuH8.js": {
+    "file": "assets/sanitizeMarkdownForMetatag-VnXtXuH8.js",
+    "name": "sanitizeMarkdownForMetatag",
+    "imports": [
+      "_rolldown-runtime-BWaJ3C7D.js",
+      "_react-CaKr0epQ.js",
+      "_jsx-runtime-lTuChwRC.js",
+      "_createLucideIcon-dpyInQuO.js",
+      "_copy-souHI26G.js",
+      "_util-CauXilBV.js",
+      "_ViewportAnchorContext-DheOFnmb.js",
+      "_Callout-CGOv-__5.js",
+      "_Button-CvKkpWMl.js",
+      "_cn-D0T3A-kS.js",
+      "_dist-DPlyxOyW.js",
+      "_dist-B4NlQVlN.js",
+      "_Typography-CWhGWm1z.js",
+      "_InlineCode-BuF3KTt6.js",
+      "_Card-Cphw1uiE.js",
+      "_SyntaxHighlight-DbFwEl8V.js"
+    ]
+  },
+  "_schemas-BdY6Kx_K.js": {
+    "file": "assets/schemas-BdY6Kx_K.js",
+    "name": "schemas"
+  },
+  "_securityCredentialsStore-C3j-LI4G.js": {
+    "file": "assets/securityCredentialsStore-C3j-LI4G.js",
+    "name": "securityCredentialsStore",
+    "imports": [
+      "_rolldown-runtime-BWaJ3C7D.js",
+      "_react-CaKr0epQ.js",
+      "_utils-DL-w7FsW.js"
+    ]
+  },
+  "_settings-DZye0CGL.js": {
+    "file": "assets/settings-DZye0CGL.js",
+    "name": "settings",
+    "imports": [
+      "_createLucideIcon-dpyInQuO.js"
+    ]
+  },
+  "_shield-check-DrlozBFE.js": {
+    "file": "assets/shield-check-DrlozBFE.js",
+    "name": "shield-check",
+    "imports": [
+      "_createLucideIcon-dpyInQuO.js"
+    ]
+  },
+  "_shiki-Bygh9aXi.js": {
+    "file": "assets/shiki-Bygh9aXi.js",
+    "name": "shiki",
+    "imports": [
+      "_rolldown-runtime-BWaJ3C7D.js",
+      "_lib-C6sZ7wlx.js",
+      "_react-CaKr0epQ.js",
+      "_jsx-runtime-lTuChwRC.js",
+      "_shiki-constants-Cbz7E3qi.js",
+      "_cn-D0T3A-kS.js"
+    ]
+  },
+  "_shiki-constants-Cbz7E3qi.js": {
+    "file": "assets/shiki-constants-Cbz7E3qi.js",
+    "name": "shiki-constants"
+  },
+  "_sidebarStore-bm89Fpbl.js": {
+    "file": "assets/sidebarStore-bm89Fpbl.js",
+    "name": "sidebarStore",
+    "imports": [
+      "_utils-DL-w7FsW.js"
+    ]
+  },
+  "_slugify-bXvLWs_E.js": {
+    "file": "assets/slugify-bXvLWs_E.js",
+    "name": "slugify"
+  },
+  "_state-CB0rTJkt.js": {
+    "file": "assets/state-CB0rTJkt.js",
+    "name": "state",
+    "imports": [
+      "_rolldown-runtime-BWaJ3C7D.js",
+      "_react-CaKr0epQ.js",
+      "_utils-DL-w7FsW.js",
+      "_os-B--Oxg4F.js"
+    ]
+  },
+  "_tsx-BOvsFOI6.js": {
+    "file": "assets/tsx-BOvsFOI6.js",
+    "name": "tsx"
+  },
+  "_typescript-j_1H8WHN.js": {
+    "file": "assets/typescript-j_1H8WHN.js",
+    "name": "typescript"
+  },
+  "_useApiIdentitySelection-DCpQGHtr.js": {
+    "file": "assets/useApiIdentitySelection-DCpQGHtr.js",
+    "name": "useApiIdentitySelection",
+    "imports": [
+      "_rolldown-runtime-BWaJ3C7D.js",
+      "_react-CaKr0epQ.js",
+      "_utils-DL-w7FsW.js",
+      "_securityCredentialsStore-C3j-LI4G.js"
+    ]
+  },
+  "_useBaseQuery-CseEOX8P.js": {
+    "file": "assets/useBaseQuery-CseEOX8P.js",
+    "name": "useBaseQuery",
+    "imports": [
+      "_rolldown-runtime-BWaJ3C7D.js",
+      "_react-CaKr0epQ.js",
+      "_jsx-runtime-lTuChwRC.js"
+    ]
+  },
+  "_useCopyToClipboard-ApE8n7o4.js": {
+    "file": "assets/useCopyToClipboard-ApE8n7o4.js",
+    "name": "useCopyToClipboard",
+    "imports": [
+      "_rolldown-runtime-BWaJ3C7D.js",
+      "_react-CaKr0epQ.js"
+    ]
+  },
+  "_useHighlighter-DZt6vfdU.js": {
+    "file": "assets/useHighlighter-DZt6vfdU.js",
+    "name": "useHighlighter",
+    "imports": [
+      "_rolldown-runtime-BWaJ3C7D.js",
+      "_react-CaKr0epQ.js",
+      "_utils-DL-w7FsW.js"
+    ]
+  },
+  "_useNavigationFrame-DtcfNB1q.js": {
+    "file": "assets/useNavigationFrame-DtcfNB1q.js",
+    "name": "useNavigationFrame",
+    "imports": [
+      "_rolldown-runtime-BWaJ3C7D.js",
+      "_react-CaKr0epQ.js",
+      "_joinUrl-BR8hJ4G7.js",
+      "_lib-CCN5VnO3.js",
+      "_utils-DL-w7FsW.js",
+      "_jsx-runtime-lTuChwRC.js",
+      "_createLucideIcon-dpyInQuO.js",
+      "_cn-D0T3A-kS.js",
+      "_preload-helper-CRzLMJPS.js",
+      "_AnchorLink-l2-u707K.js",
+      "_is-svg-component-CnZ--YPq.js"
+    ],
+    "dynamicImports": [
+      "node_modules/zudoku/src/lib/components/navigation/motionFeatures.ts"
+    ]
+  },
+  "_useQuery-DWj9z9-K.js": {
+    "file": "assets/useQuery-DWj9z9-K.js",
+    "name": "useQuery",
+    "imports": [
+      "_useBaseQuery-CseEOX8P.js"
+    ]
+  },
+  "_useWarmupSchema-BEYHo2w1.js": {
+    "file": "assets/useWarmupSchema-BEYHo2w1.js",
+    "name": "useWarmupSchema",
+    "imports": [
+      "_useQuery-DWj9z9-K.js",
+      "_openapi-BPwZCJkS.js"
+    ]
+  },
+  "_util-CauXilBV.js": {
+    "file": "assets/util-CauXilBV.js",
+    "name": "util",
+    "imports": [
+      "_rolldown-runtime-BWaJ3C7D.js",
+      "_react-CaKr0epQ.js",
+      "_dist-CvG6Cra-.js",
+      "_jsx-runtime-lTuChwRC.js",
+      "_createLucideIcon-dpyInQuO.js",
+      "_cn-D0T3A-kS.js"
+    ]
+  },
+  "_utils-DL-w7FsW.js": {
+    "file": "assets/utils-DL-w7FsW.js",
+    "name": "utils",
+    "imports": [
+      "_rolldown-runtime-BWaJ3C7D.js",
+      "_dist-DPlyxOyW.js",
+      "_joinUrl-BR8hJ4G7.js",
+      "_useQuery-DWj9z9-K.js",
+      "_react-CaKr0epQ.js",
+      "_useBaseQuery-CseEOX8P.js"
+    ]
+  },
+  "_x-BzTOOY-L.js": {
+    "file": "assets/x-BzTOOY-L.js",
+    "name": "x",
+    "imports": [
+      "_createLucideIcon-dpyInQuO.js"
+    ]
+  },
+  "node_modules/.zudoku/processed/docs-reference-cozyweb-openapi.json.js?d=1794816047640": {
+    "file": "assets/docs-reference-cozyweb-openapi.json-BLLZM8_H.js",
+    "name": "docs-reference-cozyweb-openapi.json",
+    "src": "node_modules/.zudoku/processed/docs-reference-cozyweb-openapi.json.js?d=1794816047640",
+    "isDynamicEntry": true
+  },
+  "node_modules/@fontsource-variable/geist-mono/files/geist-mono-cyrillic-ext-wght-normal.woff2": {
+    "file": "assets/geist-mono-cyrillic-ext-wght-normal-X_5orZeX.woff2",
+    "src": "node_modules/@fontsource-variable/geist-mono/files/geist-mono-cyrillic-ext-wght-normal.woff2"
+  },
+  "node_modules/@fontsource-variable/geist-mono/files/geist-mono-cyrillic-wght-normal.woff2": {
+    "file": "assets/geist-mono-cyrillic-wght-normal-DiZS0aHC.woff2",
+    "src": "node_modules/@fontsource-variable/geist-mono/files/geist-mono-cyrillic-wght-normal.woff2"
+  },
+  "node_modules/@fontsource-variable/geist-mono/files/geist-mono-latin-ext-wght-normal.woff2": {
+    "file": "assets/geist-mono-latin-ext-wght-normal-Bwz-egvJ.woff2",
+    "src": "node_modules/@fontsource-variable/geist-mono/files/geist-mono-latin-ext-wght-normal.woff2"
+  },
+  "node_modules/@fontsource-variable/geist-mono/files/geist-mono-latin-wght-normal.woff2": {
+    "file": "assets/geist-mono-latin-wght-normal-XN7g48iV.woff2",
+    "src": "node_modules/@fontsource-variable/geist-mono/files/geist-mono-latin-wght-normal.woff2"
+  },
+  "node_modules/@fontsource-variable/geist-mono/files/geist-mono-symbols2-wght-normal.woff2": {
+    "file": "assets/geist-mono-symbols2-wght-normal-CO5SzqOn.woff2",
+    "src": "node_modules/@fontsource-variable/geist-mono/files/geist-mono-symbols2-wght-normal.woff2"
+  },
+  "node_modules/@fontsource-variable/geist-mono/files/geist-mono-vietnamese-wght-normal.woff2": {
+    "file": "assets/geist-mono-vietnamese-wght-normal-DadHysG0.woff2",
+    "src": "node_modules/@fontsource-variable/geist-mono/files/geist-mono-vietnamese-wght-normal.woff2"
+  },
+  "node_modules/@fontsource-variable/geist/files/geist-cyrillic-ext-wght-normal.woff2": {
+    "file": "assets/geist-cyrillic-ext-wght-normal-DjL33-gN.woff2",
+    "src": "node_modules/@fontsource-variable/geist/files/geist-cyrillic-ext-wght-normal.woff2"
+  },
+  "node_modules/@fontsource-variable/geist/files/geist-cyrillic-wght-normal.woff2": {
+    "file": "assets/geist-cyrillic-wght-normal-BEAKL7Jp.woff2",
+    "src": "node_modules/@fontsource-variable/geist/files/geist-cyrillic-wght-normal.woff2"
+  },
+  "node_modules/@fontsource-variable/geist/files/geist-latin-ext-wght-normal.woff2": {
+    "file": "assets/geist-latin-ext-wght-normal-DC-KSUi6.woff2",
+    "src": "node_modules/@fontsource-variable/geist/files/geist-latin-ext-wght-normal.woff2"
+  },
+  "node_modules/@fontsource-variable/geist/files/geist-latin-wght-normal.woff2": {
+    "file": "assets/geist-latin-wght-normal-BgDaEnEv.woff2",
+    "src": "node_modules/@fontsource-variable/geist/files/geist-latin-wght-normal.woff2"
+  },
+  "node_modules/@fontsource-variable/geist/files/geist-vietnamese-wght-normal.woff2": {
+    "file": "assets/geist-vietnamese-wght-normal-6IgcOCM7.woff2",
+    "src": "node_modules/@fontsource-variable/geist/files/geist-vietnamese-wght-normal.woff2"
+  },
+  "node_modules/@shikijs/langs/dist/css.mjs": {
+    "file": "assets/css-DgaLhXQH.js",
+    "name": "css",
+    "src": "node_modules/@shikijs/langs/dist/css.mjs",
+    "isDynamicEntry": true,
+    "imports": [
+      "_css-BGIxQoYs.js"
+    ]
+  },
+  "node_modules/@shikijs/langs/dist/go.mjs": {
+    "file": "assets/go-rLFTqkRN.js",
+    "name": "go",
+    "src": "node_modules/@shikijs/langs/dist/go.mjs",
+    "isDynamicEntry": true
+  },
+  "node_modules/@shikijs/langs/dist/graphql.mjs": {
+    "file": "assets/graphql-DIYE6kQP.js",
+    "name": "graphql",
+    "src": "node_modules/@shikijs/langs/dist/graphql.mjs",
+    "isDynamicEntry": true,
+    "imports": [
+      "_javascript-BzbQS41l.js",
+      "_typescript-j_1H8WHN.js",
+      "_jsx-D3KKoC5L.js",
+      "_tsx-BOvsFOI6.js"
+    ]
+  },
+  "node_modules/@shikijs/langs/dist/html.mjs": {
+    "file": "assets/html-CvFb5cGI.js",
+    "name": "html",
+    "src": "node_modules/@shikijs/langs/dist/html.mjs",
+    "isDynamicEntry": true,
+    "imports": [
+      "_javascript-BzbQS41l.js",
+      "_css-BGIxQoYs.js"
+    ]
+  },
+  "node_modules/@shikijs/langs/dist/java.mjs": {
+    "file": "assets/java-_ATy9zCa.js",
+    "name": "java",
+    "src": "node_modules/@shikijs/langs/dist/java.mjs",
+    "isDynamicEntry": true,
+    "imports": [
+      "_java-BtIQNnN0.js"
+    ]
+  },
+  "node_modules/@shikijs/langs/dist/javascript.mjs": {
+    "file": "assets/javascript-CpIGwZ_Y.js",
+    "name": "javascript",
+    "src": "node_modules/@shikijs/langs/dist/javascript.mjs",
+    "isDynamicEntry": true,
+    "imports": [
+      "_javascript-BzbQS41l.js"
+    ]
+  },
+  "node_modules/@shikijs/langs/dist/json.mjs": {
+    "file": "assets/json-qhed-kSA.js",
+    "name": "json",
+    "src": "node_modules/@shikijs/langs/dist/json.mjs",
+    "isDynamicEntry": true
+  },
+  "node_modules/@shikijs/langs/dist/jsonc.mjs": {
+    "file": "assets/jsonc-CYpm1nAK.js",
+    "name": "jsonc",
+    "src": "node_modules/@shikijs/langs/dist/jsonc.mjs",
+    "isDynamicEntry": true
+  },
+  "node_modules/@shikijs/langs/dist/jsx.mjs": {
+    "file": "assets/jsx-C4yDKi0A.js",
+    "name": "jsx",
+    "src": "node_modules/@shikijs/langs/dist/jsx.mjs",
+    "isDynamicEntry": true,
+    "imports": [
+      "_jsx-D3KKoC5L.js"
+    ]
+  },
+  "node_modules/@shikijs/langs/dist/markdown.mjs": {
+    "file": "assets/markdown-BYOwaDjH.js",
+    "name": "markdown",
+    "src": "node_modules/@shikijs/langs/dist/markdown.mjs",
+    "isDynamicEntry": true
+  },
+  "node_modules/@shikijs/langs/dist/mdx.mjs": {
+    "file": "assets/mdx-DQZ5AkYe.js",
+    "name": "mdx",
+    "src": "node_modules/@shikijs/langs/dist/mdx.mjs",
+    "isDynamicEntry": true
+  },
+  "node_modules/@shikijs/langs/dist/python.mjs": {
+    "file": "assets/python-gzcpVVnB.js",
+    "name": "python",
+    "src": "node_modules/@shikijs/langs/dist/python.mjs",
+    "isDynamicEntry": true
+  },
+  "node_modules/@shikijs/langs/dist/shellscript.mjs": {
+    "file": "assets/shellscript-CLZ0U2zV.js",
+    "name": "shellscript",
+    "src": "node_modules/@shikijs/langs/dist/shellscript.mjs",
+    "isDynamicEntry": true
+  },
+  "node_modules/@shikijs/langs/dist/tsx.mjs": {
+    "file": "assets/tsx-CGosfAUg.js",
+    "name": "tsx",
+    "src": "node_modules/@shikijs/langs/dist/tsx.mjs",
+    "isDynamicEntry": true,
+    "imports": [
+      "_tsx-BOvsFOI6.js"
+    ]
+  },
+  "node_modules/@shikijs/langs/dist/typescript.mjs": {
+    "file": "assets/typescript-Bb1J8qyy.js",
+    "name": "typescript",
+    "src": "node_modules/@shikijs/langs/dist/typescript.mjs",
+    "isDynamicEntry": true,
+    "imports": [
+      "_typescript-j_1H8WHN.js"
+    ]
+  },
+  "node_modules/@shikijs/langs/dist/xml.mjs": {
+    "file": "assets/xml-bCxBCBTM.js",
+    "name": "xml",
+    "src": "node_modules/@shikijs/langs/dist/xml.mjs",
+    "isDynamicEntry": true,
+    "imports": [
+      "_java-BtIQNnN0.js"
+    ]
+  },
+  "node_modules/@shikijs/langs/dist/yaml.mjs": {
+    "file": "assets/yaml-rwi0_p6S.js",
+    "name": "yaml",
+    "src": "node_modules/@shikijs/langs/dist/yaml.mjs",
+    "isDynamicEntry": true
+  },
+  "node_modules/@shikijs/themes/dist/github-dark.mjs": {
+    "file": "assets/github-dark-C-LZuMrd.js",
+    "name": "github-dark",
+    "src": "node_modules/@shikijs/themes/dist/github-dark.mjs",
+    "isDynamicEntry": true
+  },
+  "node_modules/@shikijs/themes/dist/github-light.mjs": {
+    "file": "assets/github-light-EUqPIrTm.js",
+    "name": "github-light",
+    "src": "node_modules/@shikijs/themes/dist/github-light.mjs",
+    "isDynamicEntry": true
+  },
+  "node_modules/yaml/browser/index.js": {
+    "file": "assets/browser-CJconJyP.js",
+    "name": "browser",
+    "src": "node_modules/yaml/browser/index.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-BWaJ3C7D.js"
+    ]
+  },
+  "node_modules/zudoku/src/app/entry.client.tsx": {
+    "file": "assets/entry.client-BIlGdKI3.js",
+    "name": "entry.client",
+    "src": "node_modules/zudoku/src/app/entry.client.tsx",
+    "isEntry": true,
+    "imports": [
+      "_rolldown-runtime-BWaJ3C7D.js",
+      "_react-CaKr0epQ.js",
+      "_dist-BUwp88WZ.js",
+      "_dist-CvG6Cra-.js",
+      "_lib-CCN5VnO3.js",
+      "_joinUrl-BR8hJ4G7.js",
+      "_RouteGuard-8LCf5kgV.js",
+      "_useBaseQuery-CseEOX8P.js",
+      "_schemas-BdY6Kx_K.js",
+      "_mutation-CETZUjvD.js",
+      "_components-BKEiKLyp.js",
+      "_dist-Dqijgka-.js",
+      "_jsx-runtime-lTuChwRC.js",
+      "_openapi-BPwZCJkS.js",
+      "_preload-helper-CRzLMJPS.js",
+      "_utils-DL-w7FsW.js",
+      "_createLucideIcon-dpyInQuO.js",
+      "_Callout-CGOv-__5.js",
+      "_shield-check-DrlozBFE.js",
+      "_lib-BttBLMlh.js",
+      "_dist-BafX0xnG.js",
+      "_react-error-boundary-CqpEkS0D.js",
+      "_DeveloperHint-D4E_S6lb.js",
+      "_Heading-BIbGL12N.js",
+      "_Typography-CWhGWm1z.js",
+      "_invariant-Btg-HG37.js",
+      "_Alert-Cv7-z5I_.js",
+      "_AnchorLink-l2-u707K.js",
+      "_dist-DPlyxOyW.js",
+      "_cn-D0T3A-kS.js",
+      "_InlineCode-BuF3KTt6.js",
+      "_shiki-constants-Cbz7E3qi.js",
+      "_Badge-DZvm_1cj.js",
+      "_Button-CvKkpWMl.js",
+      "_CodeBlock-C1vLS6VD.js",
+      "_CodeTabPanel-C5xyVcYF.js",
+      "_ViewportAnchorContext-DheOFnmb.js",
+      "_Slot-j7aPb4fk.js",
+      "_useQuery-DWj9z9-K.js",
+      "_Spinner-DhDugmhf.js"
+    ],
+    "dynamicImports": [
+      "node_modules/.zudoku/processed/docs-reference-cozyweb-openapi.json.js?d=1794816047640",
+      "node_modules/zudoku/src/lib/plugins/markdown/MdxPage.tsx",
+      "pages/docs/security.mdx",
+      "pages/docs/introduction.mdx",
+      "pages/docs/getting-started.mdx",
+      "pages/docs/errors.mdx",
+      "pages/docs/changelog.mdx",
+      "node_modules/zudoku/src/lib/plugins/search-pagefind/PagefindSearch.tsx",
+      "node_modules/zudoku/src/lib/ui/SyntaxHighlight.tsx",
+      "node_modules/zudoku/src/lib/components/Mermaid.tsx",
+      "node_modules/zudoku/src/lib/ui/CodeTabs.tsx",
+      "node_modules/zudoku/src/lib/shiki.ts",
+      "virtual:zudoku-shiki-register"
+    ],
+    "css": [
+      "assets/entry-PqiounIk.css"
+    ],
+    "assets": [
+      "assets/geist-cyrillic-ext-wght-normal-DjL33-gN.woff2",
+      "assets/geist-cyrillic-wght-normal-BEAKL7Jp.woff2",
+      "assets/geist-vietnamese-wght-normal-6IgcOCM7.woff2",
+      "assets/geist-latin-ext-wght-normal-DC-KSUi6.woff2",
+      "assets/geist-latin-wght-normal-BgDaEnEv.woff2",
+      "assets/geist-mono-cyrillic-ext-wght-normal-X_5orZeX.woff2",
+      "assets/geist-mono-cyrillic-wght-normal-DiZS0aHC.woff2",
+      "assets/geist-mono-symbols2-wght-normal-CO5SzqOn.woff2",
+      "assets/geist-mono-vietnamese-wght-normal-DadHysG0.woff2",
+      "assets/geist-mono-latin-ext-wght-normal-Bwz-egvJ.woff2",
+      "assets/geist-mono-latin-wght-normal-XN7g48iV.woff2"
+    ]
+  },
+  "node_modules/zudoku/src/lib/assets/language-icons/bun.tsx": {
+    "file": "assets/bun-DCYx_vmc.js",
+    "name": "bun",
+    "src": "node_modules/zudoku/src/lib/assets/language-icons/bun.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_jsx-runtime-lTuChwRC.js"
+    ]
+  },
+  "node_modules/zudoku/src/lib/assets/language-icons/c.tsx": {
+    "file": "assets/c-C5TWMc0M.js",
+    "name": "c",
+    "src": "node_modules/zudoku/src/lib/assets/language-icons/c.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_jsx-runtime-lTuChwRC.js"
+    ]
+  },
+  "node_modules/zudoku/src/lib/assets/language-icons/commonlisp.tsx": {
+    "file": "assets/commonlisp-BeEhhRG8.js",
+    "name": "commonlisp",
+    "src": "node_modules/zudoku/src/lib/assets/language-icons/commonlisp.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_jsx-runtime-lTuChwRC.js"
+    ]
+  },
+  "node_modules/zudoku/src/lib/assets/language-icons/cpp.tsx": {
+    "file": "assets/cpp-DOS-_odg.js",
+    "name": "cpp",
+    "src": "node_modules/zudoku/src/lib/assets/language-icons/cpp.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_jsx-runtime-lTuChwRC.js"
+    ]
+  },
+  "node_modules/zudoku/src/lib/assets/language-icons/csharp.tsx": {
+    "file": "assets/csharp-CNcexMur.js",
+    "name": "csharp",
+    "src": "node_modules/zudoku/src/lib/assets/language-icons/csharp.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_jsx-runtime-lTuChwRC.js"
+    ]
+  },
+  "node_modules/zudoku/src/lib/assets/language-icons/css.tsx": {
+    "file": "assets/css-Cdx6cOYH.js",
+    "name": "css",
+    "src": "node_modules/zudoku/src/lib/assets/language-icons/css.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_jsx-runtime-lTuChwRC.js"
+    ]
+  },
+  "node_modules/zudoku/src/lib/assets/language-icons/dart.tsx": {
+    "file": "assets/dart-DylEH01p.js",
+    "name": "dart",
+    "src": "node_modules/zudoku/src/lib/assets/language-icons/dart.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_jsx-runtime-lTuChwRC.js"
+    ]
+  },
+  "node_modules/zudoku/src/lib/assets/language-icons/elixir.tsx": {
+    "file": "assets/elixir-BC_78M-y.js",
+    "name": "elixir",
+    "src": "node_modules/zudoku/src/lib/assets/language-icons/elixir.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_jsx-runtime-lTuChwRC.js"
+    ]
+  },
+  "node_modules/zudoku/src/lib/assets/language-icons/go.tsx": {
+    "file": "assets/go-ChcaTaxI.js",
+    "name": "go",
+    "src": "node_modules/zudoku/src/lib/assets/language-icons/go.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_jsx-runtime-lTuChwRC.js"
+    ]
+  },
+  "node_modules/zudoku/src/lib/assets/language-icons/graphql.tsx": {
+    "file": "assets/graphql-qjsvq9BA.js",
+    "name": "graphql",
+    "src": "node_modules/zudoku/src/lib/assets/language-icons/graphql.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_jsx-runtime-lTuChwRC.js"
+    ]
+  },
+  "node_modules/zudoku/src/lib/assets/language-icons/html.tsx": {
+    "file": "assets/html-DSYAmhCJ.js",
+    "name": "html",
+    "src": "node_modules/zudoku/src/lib/assets/language-icons/html.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_jsx-runtime-lTuChwRC.js"
+    ]
+  },
+  "node_modules/zudoku/src/lib/assets/language-icons/java.tsx": {
+    "file": "assets/java-Bc3GsDB7.js",
+    "name": "java",
+    "src": "node_modules/zudoku/src/lib/assets/language-icons/java.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_jsx-runtime-lTuChwRC.js"
+    ]
+  },
+  "node_modules/zudoku/src/lib/assets/language-icons/javascript.tsx": {
+    "file": "assets/javascript-TKWL30IS.js",
+    "name": "javascript",
+    "src": "node_modules/zudoku/src/lib/assets/language-icons/javascript.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_jsx-runtime-lTuChwRC.js"
+    ]
+  },
+  "node_modules/zudoku/src/lib/assets/language-icons/json.tsx": {
+    "file": "assets/json-Cht0Urlt.js",
+    "name": "json",
+    "src": "node_modules/zudoku/src/lib/assets/language-icons/json.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_jsx-runtime-lTuChwRC.js"
+    ]
+  },
+  "node_modules/zudoku/src/lib/assets/language-icons/kotlin.tsx": {
+    "file": "assets/kotlin-dTogGTWK.js",
+    "name": "kotlin",
+    "src": "node_modules/zudoku/src/lib/assets/language-icons/kotlin.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_jsx-runtime-lTuChwRC.js"
+    ]
+  },
+  "node_modules/zudoku/src/lib/assets/language-icons/markdown.tsx": {
+    "file": "assets/markdown-Dh68QJdv.js",
+    "name": "markdown",
+    "src": "node_modules/zudoku/src/lib/assets/language-icons/markdown.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_jsx-runtime-lTuChwRC.js"
+    ]
+  },
+  "node_modules/zudoku/src/lib/assets/language-icons/mdx.tsx": {
+    "file": "assets/mdx-D0UKH4rW.js",
+    "name": "mdx",
+    "src": "node_modules/zudoku/src/lib/assets/language-icons/mdx.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_jsx-runtime-lTuChwRC.js"
+    ]
+  },
+  "node_modules/zudoku/src/lib/assets/language-icons/npm.tsx": {
+    "file": "assets/npm-CXuqwzAs.js",
+    "name": "npm",
+    "src": "node_modules/zudoku/src/lib/assets/language-icons/npm.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_jsx-runtime-lTuChwRC.js"
+    ]
+  },
+  "node_modules/zudoku/src/lib/assets/language-icons/objectivec.tsx": {
+    "file": "assets/objectivec-DD-djlDl.js",
+    "name": "objectivec",
+    "src": "node_modules/zudoku/src/lib/assets/language-icons/objectivec.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_jsx-runtime-lTuChwRC.js"
+    ]
+  },
+  "node_modules/zudoku/src/lib/assets/language-icons/ocaml.tsx": {
+    "file": "assets/ocaml-CIUfxaBX.js",
+    "name": "ocaml",
+    "src": "node_modules/zudoku/src/lib/assets/language-icons/ocaml.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_jsx-runtime-lTuChwRC.js"
+    ]
+  },
+  "node_modules/zudoku/src/lib/assets/language-icons/php.tsx": {
+    "file": "assets/php-CfcJ1841.js",
+    "name": "php",
+    "src": "node_modules/zudoku/src/lib/assets/language-icons/php.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_jsx-runtime-lTuChwRC.js"
+    ]
+  },
+  "node_modules/zudoku/src/lib/assets/language-icons/pnpm.tsx": {
+    "file": "assets/pnpm-Dq1Ru7ra.js",
+    "name": "pnpm",
+    "src": "node_modules/zudoku/src/lib/assets/language-icons/pnpm.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_jsx-runtime-lTuChwRC.js"
+    ]
+  },
+  "node_modules/zudoku/src/lib/assets/language-icons/powershell.tsx": {
+    "file": "assets/powershell-Dj6L59dd.js",
+    "name": "powershell",
+    "src": "node_modules/zudoku/src/lib/assets/language-icons/powershell.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_jsx-runtime-lTuChwRC.js"
+    ]
+  },
+  "node_modules/zudoku/src/lib/assets/language-icons/python.tsx": {
+    "file": "assets/python-Cs9GCXYg.js",
+    "name": "python",
+    "src": "node_modules/zudoku/src/lib/assets/language-icons/python.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_jsx-runtime-lTuChwRC.js"
+    ]
+  },
+  "node_modules/zudoku/src/lib/assets/language-icons/react.tsx": {
+    "file": "assets/react-v5Bzge7V.js",
+    "name": "react",
+    "src": "node_modules/zudoku/src/lib/assets/language-icons/react.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_jsx-runtime-lTuChwRC.js"
+    ]
+  },
+  "node_modules/zudoku/src/lib/assets/language-icons/ruby.tsx": {
+    "file": "assets/ruby-CWX744ON.js",
+    "name": "ruby",
+    "src": "node_modules/zudoku/src/lib/assets/language-icons/ruby.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_jsx-runtime-lTuChwRC.js"
+    ]
+  },
+  "node_modules/zudoku/src/lib/assets/language-icons/rust.tsx": {
+    "file": "assets/rust-Dbt4W-jK.js",
+    "name": "rust",
+    "src": "node_modules/zudoku/src/lib/assets/language-icons/rust.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_jsx-runtime-lTuChwRC.js"
+    ]
+  },
+  "node_modules/zudoku/src/lib/assets/language-icons/scala.tsx": {
+    "file": "assets/scala-DT4Er3fH.js",
+    "name": "scala",
+    "src": "node_modules/zudoku/src/lib/assets/language-icons/scala.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_jsx-runtime-lTuChwRC.js"
+    ]
+  },
+  "node_modules/zudoku/src/lib/assets/language-icons/shell.tsx": {
+    "file": "assets/shell-C3a0E9v5.js",
+    "name": "shell",
+    "src": "node_modules/zudoku/src/lib/assets/language-icons/shell.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_jsx-runtime-lTuChwRC.js"
+    ]
+  },
+  "node_modules/zudoku/src/lib/assets/language-icons/swift.tsx": {
+    "file": "assets/swift-BRMGKZiJ.js",
+    "name": "swift",
+    "src": "node_modules/zudoku/src/lib/assets/language-icons/swift.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_jsx-runtime-lTuChwRC.js"
+    ]
+  },
+  "node_modules/zudoku/src/lib/assets/language-icons/toml.tsx": {
+    "file": "assets/toml-BFlZ6Z1R.js",
+    "name": "toml",
+    "src": "node_modules/zudoku/src/lib/assets/language-icons/toml.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_jsx-runtime-lTuChwRC.js"
+    ]
+  },
+  "node_modules/zudoku/src/lib/assets/language-icons/typescript.tsx": {
+    "file": "assets/typescript-D0I-uCiN.js",
+    "name": "typescript",
+    "src": "node_modules/zudoku/src/lib/assets/language-icons/typescript.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_jsx-runtime-lTuChwRC.js"
+    ]
+  },
+  "node_modules/zudoku/src/lib/assets/language-icons/xml.tsx": {
+    "file": "assets/xml-D4UdgnEM.js",
+    "name": "xml",
+    "src": "node_modules/zudoku/src/lib/assets/language-icons/xml.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_jsx-runtime-lTuChwRC.js"
+    ]
+  },
+  "node_modules/zudoku/src/lib/assets/language-icons/yaml.tsx": {
+    "file": "assets/yaml-B9B8MSB0.js",
+    "name": "yaml",
+    "src": "node_modules/zudoku/src/lib/assets/language-icons/yaml.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_jsx-runtime-lTuChwRC.js"
+    ]
+  },
+  "node_modules/zudoku/src/lib/assets/language-icons/yarn.tsx": {
+    "file": "assets/yarn-Ctjqn5Wd.js",
+    "name": "yarn",
+    "src": "node_modules/zudoku/src/lib/assets/language-icons/yarn.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_jsx-runtime-lTuChwRC.js"
+    ]
+  },
+  "node_modules/zudoku/src/lib/assets/language-icons/zig.tsx": {
+    "file": "assets/zig-Buv7nlF1.js",
+    "name": "zig",
+    "src": "node_modules/zudoku/src/lib/assets/language-icons/zig.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_jsx-runtime-lTuChwRC.js"
+    ]
+  },
+  "node_modules/zudoku/src/lib/components/Markdown.tsx": {
+    "file": "assets/Markdown-C7iH_VV8.js",
+    "name": "Markdown",
+    "src": "node_modules/zudoku/src/lib/components/Markdown.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_Markdown-Dr1CPpR2.js"
+    ]
+  },
+  "node_modules/zudoku/src/lib/components/Mermaid.tsx": {
+    "file": "assets/Mermaid-CIivYl4Q.js",
+    "name": "Mermaid",
+    "src": "node_modules/zudoku/src/lib/components/Mermaid.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-BWaJ3C7D.js",
+      "_useQuery-DWj9z9-K.js",
+      "_react-CaKr0epQ.js",
+      "_Alert-Cv7-z5I_.js",
+      "_dist-BafX0xnG.js",
+      "_Spinner-DhDugmhf.js",
+      "_jsx-runtime-lTuChwRC.js",
+      "_preload-helper-CRzLMJPS.js"
+    ],
+    "dynamicImports": [
+      "__vite-optional-peer-dep:mermaid:zudoku"
+    ]
+  },
+  "node_modules/zudoku/src/lib/components/MobileTopNavigationDrawer.tsx": {
+    "file": "assets/MobileTopNavigationDrawer-BFC3cpY1.js",
+    "name": "MobileTopNavigationDrawer",
+    "src": "node_modules/zudoku/src/lib/components/MobileTopNavigationDrawer.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_util-CauXilBV.js",
+      "_es-DgAtWTG-.js",
+      "_chevron-down-Df01jMdb.js",
+      "_log-out-B_KVu_nt.js",
+      "_lib-CCN5VnO3.js",
+      "_joinUrl-BR8hJ4G7.js",
+      "_Button-CvKkpWMl.js",
+      "_Separator-CZ_XaviP.js",
+      "_PoweredByZudoku-COvUwUVF.js",
+      "_dist-Dqijgka-.js",
+      "_Collapsible-BfeQh5W_.js",
+      "_Drawer-PZGv9SF3.js",
+      "_utils-DL-w7FsW.js",
+      "_jsx-runtime-lTuChwRC.js"
+    ]
+  },
+  "node_modules/zudoku/src/lib/components/navigation/MobileNavigationDrawer.tsx": {
+    "file": "assets/MobileNavigationDrawer-DSH6xdzI.js",
+    "name": "MobileNavigationDrawer",
+    "src": "node_modules/zudoku/src/lib/components/navigation/MobileNavigationDrawer.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_util-CauXilBV.js",
+      "_Drawer-PZGv9SF3.js",
+      "_AnchorLink-l2-u707K.js",
+      "_useNavigationFrame-DtcfNB1q.js",
+      "_utils-DL-w7FsW.js",
+      "_jsx-runtime-lTuChwRC.js"
+    ]
+  },
+  "node_modules/zudoku/src/lib/components/navigation/motionFeatures.ts": {
+    "file": "assets/motionFeatures-BYgDyWxt.js",
+    "name": "motionFeatures",
+    "src": "node_modules/zudoku/src/lib/components/navigation/motionFeatures.ts",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-BWaJ3C7D.js",
+      "_is-svg-component-CnZ--YPq.js",
+      "_react-CaKr0epQ.js"
+    ]
+  },
+  "node_modules/zudoku/src/lib/graphiql/loadGraphiQLFromCdn.ts": {
+    "file": "assets/loadGraphiQLFromCdn-C01mnT3f.js",
+    "name": "loadGraphiQLFromCdn",
+    "src": "node_modules/zudoku/src/lib/graphiql/loadGraphiQLFromCdn.ts",
+    "isDynamicEntry": true,
+    "imports": [
+      "_loadGraphiQLFromCdn-C73zODRH.js"
+    ]
+  },
+  "node_modules/zudoku/src/lib/plugins/markdown/MdxPage.tsx": {
+    "file": "assets/MdxPage-C8LRtvy9.js",
+    "name": "MdxPage",
+    "src": "node_modules/zudoku/src/lib/plugins/markdown/MdxPage.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-BWaJ3C7D.js",
+      "_lib-BttBLMlh.js",
+      "_dist-BUwp88WZ.js",
+      "_createLucideIcon-dpyInQuO.js",
+      "_copy-souHI26G.js",
+      "_chevron-down-Df01jMdb.js",
+      "_ViewportAnchorContext-DheOFnmb.js",
+      "_Toc-CNeotYTh.js",
+      "_react-CaKr0epQ.js",
+      "_joinUrl-BR8hJ4G7.js",
+      "_Button-CvKkpWMl.js",
+      "_AiAssistantMenuItems-CbUCBNac.js",
+      "_DropdownMenu-B7RHPjD-.js",
+      "_Popover-rIkv0M7c.js",
+      "_Heading-BIbGL12N.js",
+      "_ClientOnly-s5RVTfn7.js",
+      "_utils-DL-w7FsW.js",
+      "_DeveloperHint-D4E_S6lb.js",
+      "_sidebarStore-bm89Fpbl.js",
+      "_Pagination-Dbhq7ncy.js",
+      "_Slot-j7aPb4fk.js",
+      "_Typography-CWhGWm1z.js",
+      "_cn-D0T3A-kS.js",
+      "_slugify-bXvLWs_E.js",
+      "_jsx-runtime-lTuChwRC.js"
+    ]
+  },
+  "node_modules/zudoku/src/lib/plugins/openapi/McpCatalog.tsx": {
+    "file": "assets/McpCatalog-Tx-p98T_.js",
+    "name": "McpCatalog",
+    "src": "node_modules/zudoku/src/lib/plugins/openapi/McpCatalog.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-BWaJ3C7D.js",
+      "_joinUrl-BR8hJ4G7.js",
+      "_dist-BUwp88WZ.js",
+      "_Input-BXr3CIpz.js",
+      "_x-BzTOOY-L.js",
+      "_react-CaKr0epQ.js",
+      "_lib-CCN5VnO3.js",
+      "_Markdown-Dr1CPpR2.js",
+      "_ApiHeader-ouLDhJW3.js",
+      "_state-CB0rTJkt.js",
+      "_Badge-DZvm_1cj.js",
+      "_Button-CvKkpWMl.js",
+      "_Card-Cphw1uiE.js",
+      "_Dialog-n2MvzU6o.js",
+      "_InputGroup-B1-qj4VM.js",
+      "_Kbd-DEXG_-2h.js",
+      "_Select-DHN4R70C.js",
+      "_sanitizeMarkdownForMetatag-VnXtXuH8.js",
+      "_openapi-BPwZCJkS.js",
+      "_jsx-runtime-lTuChwRC.js"
+    ]
+  },
+  "node_modules/zudoku/src/lib/plugins/openapi/OasProvider.tsx": {
+    "file": "assets/OasProvider-Cj3yGkiL.js",
+    "name": "OasProvider",
+    "src": "node_modules/zudoku/src/lib/plugins/openapi/OasProvider.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-BWaJ3C7D.js",
+      "_react-CaKr0epQ.js",
+      "_components-BKEiKLyp.js",
+      "_joinUrl-BR8hJ4G7.js",
+      "_openapi-BPwZCJkS.js",
+      "_jsx-runtime-lTuChwRC.js"
+    ]
+  },
+  "node_modules/zudoku/src/lib/plugins/openapi/OperationList.tsx": {
+    "file": "assets/OperationList-DuEKwlEq.js",
+    "name": "OperationList",
+    "src": "node_modules/zudoku/src/lib/plugins/openapi/OperationList.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-BWaJ3C7D.js",
+      "_joinUrl-BR8hJ4G7.js",
+      "_dist-BUwp88WZ.js",
+      "_components-BKEiKLyp.js",
+      "_utils-DL-w7FsW.js",
+      "_Markdown-Dr1CPpR2.js",
+      "_ApiHeader-ouLDhJW3.js",
+      "_schemas-BdY6Kx_K.js",
+      "_Pagination-Dbhq7ncy.js",
+      "_openapi-BPwZCJkS.js",
+      "_copy-souHI26G.js",
+      "_createLucideIcon-dpyInQuO.js",
+      "_react-CaKr0epQ.js",
+      "_Input-BXr3CIpz.js",
+      "_Button-CvKkpWMl.js",
+      "_Popover-rIkv0M7c.js",
+      "_PlaygroundDialog-oCZ_2cOK.js",
+      "_cn-D0T3A-kS.js",
+      "_jsx-runtime-lTuChwRC.js",
+      "_state-CB0rTJkt.js",
+      "_Badge-DZvm_1cj.js",
+      "_Separator-CZ_XaviP.js",
+      "_Heading-BIbGL12N.js",
+      "_dist-yFRPhZ-K.js",
+      "_chevron-down-Df01jMdb.js",
+      "_util-CauXilBV.js",
+      "_SchemaView-DapnVM8o.js",
+      "_sanitizeMarkdownForMetatag-VnXtXuH8.js",
+      "_Item-C4zoQb5v.js",
+      "_dist-Dqijgka-.js",
+      "_key-round-2kGuLlJG.js",
+      "_lock-Bhwowgbp.js",
+      "_shield-check-DrlozBFE.js",
+      "_dist-CvG6Cra-.js",
+      "_dist-B4NlQVlN.js",
+      "_Combination-ChcetCwg.js",
+      "_preload-helper-CRzLMJPS.js",
+      "_lib-CCN5VnO3.js",
+      "_SyntaxHighlight-DbFwEl8V.js",
+      "_securityCredentialsStore-C3j-LI4G.js",
+      "_Tooltip-Ckp1Az76.js",
+      "_useApiIdentitySelection-DCpQGHtr.js",
+      "_useQuery-DWj9z9-K.js",
+      "_Dialog-n2MvzU6o.js",
+      "_Collapsible-BfeQh5W_.js",
+      "_ViewportAnchorContext-DheOFnmb.js",
+      "_useWarmupSchema-BEYHo2w1.js"
+    ],
+    "dynamicImports": [
+      "node_modules/zudoku/src/lib/components/Markdown.tsx",
+      "node_modules/zudoku/src/lib/plugins/openapi/playground/GraphiQL.tsx",
+      "node_modules/zudoku/src/lib/graphiql/loadGraphiQLFromCdn.ts"
+    ]
+  },
+  "node_modules/zudoku/src/lib/plugins/openapi/SchemaInfo.tsx": {
+    "file": "assets/SchemaInfo-CwRKr8Wg.js",
+    "name": "SchemaInfo",
+    "src": "node_modules/zudoku/src/lib/plugins/openapi/SchemaInfo.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_joinUrl-BR8hJ4G7.js",
+      "_dist-BUwp88WZ.js",
+      "_createLucideIcon-dpyInQuO.js",
+      "_Badge-DZvm_1cj.js",
+      "_key-round-2kGuLlJG.js",
+      "_lock-Bhwowgbp.js",
+      "_shield-check-DrlozBFE.js",
+      "_lib-CCN5VnO3.js",
+      "_components-BKEiKLyp.js",
+      "_Separator-CZ_XaviP.js",
+      "_Markdown-Dr1CPpR2.js",
+      "_sidebarStore-bm89Fpbl.js",
+      "_ApiHeader-ouLDhJW3.js",
+      "_Button-CvKkpWMl.js",
+      "_Card-Cphw1uiE.js",
+      "_Item-C4zoQb5v.js",
+      "_Popover-rIkv0M7c.js",
+      "_cn-D0T3A-kS.js",
+      "_slugify-bXvLWs_E.js",
+      "_openapi-BPwZCJkS.js",
+      "_useWarmupSchema-BEYHo2w1.js",
+      "_jsx-runtime-lTuChwRC.js"
+    ]
+  },
+  "node_modules/zudoku/src/lib/plugins/openapi/SchemaList.tsx": {
+    "file": "assets/SchemaList-Chb-U99p.js",
+    "name": "SchemaList",
+    "src": "node_modules/zudoku/src/lib/plugins/openapi/SchemaList.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_joinUrl-BR8hJ4G7.js",
+      "_dist-BUwp88WZ.js",
+      "_util-CauXilBV.js",
+      "_Button-CvKkpWMl.js",
+      "_Collapsible-BfeQh5W_.js",
+      "_Heading-BIbGL12N.js",
+      "_Toc-CNeotYTh.js",
+      "_ApiHeader-ouLDhJW3.js",
+      "_slugify-bXvLWs_E.js",
+      "_openapi-BPwZCJkS.js",
+      "_SchemaView-DapnVM8o.js",
+      "_jsx-runtime-lTuChwRC.js"
+    ]
+  },
+  "node_modules/zudoku/src/lib/plugins/openapi/client/createServer.ts": {
+    "file": "assets/createServer-B7eKI-Mu.js",
+    "name": "createServer",
+    "src": "node_modules/zudoku/src/lib/plugins/openapi/client/createServer.ts",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-BWaJ3C7D.js",
+      "_slugify-bXvLWs_E.js",
+      "_constants-DezTRlnT.js",
+      "_preload-helper-CRzLMJPS.js"
+    ],
+    "dynamicImports": [
+      "node_modules/yaml/browser/index.js"
+    ]
+  },
+  "node_modules/zudoku/src/lib/plugins/openapi/playground/GraphiQL.tsx": {
+    "file": "assets/GraphiQL-DrNndmUs.js",
+    "name": "GraphiQL",
+    "src": "node_modules/zudoku/src/lib/plugins/openapi/playground/GraphiQL.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-BWaJ3C7D.js",
+      "_react-CaKr0epQ.js",
+      "_react-error-boundary-CqpEkS0D.js",
+      "_Spinner-DhDugmhf.js",
+      "_Alert-Cv7-z5I_.js",
+      "_invariant-Btg-HG37.js",
+      "_jsx-runtime-lTuChwRC.js",
+      "_preload-helper-CRzLMJPS.js",
+      "_dist-BafX0xnG.js",
+      "_cn-D0T3A-kS.js",
+      "_securityCredentialsStore-C3j-LI4G.js",
+      "_loadGraphiQLFromCdn-C73zODRH.js",
+      "_useApiIdentitySelection-DCpQGHtr.js"
+    ],
+    "dynamicImports": [
+      "node_modules/zudoku/src/lib/ui/SyntaxHighlight.tsx"
+    ],
+    "css": [
+      "assets/GraphiQL-D52MZXbo.css"
+    ]
+  },
+  "node_modules/zudoku/src/lib/plugins/openapi/playground/PlaygroundDialog.tsx": {
+    "file": "assets/PlaygroundDialog-CFmZJJkd.js",
+    "name": "PlaygroundDialog",
+    "src": "node_modules/zudoku/src/lib/plugins/openapi/playground/PlaygroundDialog.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_PlaygroundDialog-oCZ_2cOK.js"
+    ]
+  },
+  "node_modules/zudoku/src/lib/plugins/search-pagefind/IndexingDialog.tsx": {
+    "file": "assets/IndexingDialog-2St_zram.js",
+    "name": "IndexingDialog",
+    "src": "node_modules/zudoku/src/lib/plugins/search-pagefind/IndexingDialog.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-BWaJ3C7D.js",
+      "_dist-SvmlFT7T.js",
+      "_react-CaKr0epQ.js",
+      "_Button-CvKkpWMl.js",
+      "_Dialog-n2MvzU6o.js",
+      "_jsx-runtime-lTuChwRC.js"
+    ]
+  },
+  "node_modules/zudoku/src/lib/plugins/search-pagefind/PagefindSearch.tsx": {
+    "file": "assets/PagefindSearch-C8pizzvS.js",
+    "name": "PagefindSearch",
+    "src": "node_modules/zudoku/src/lib/plugins/search-pagefind/PagefindSearch.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-BWaJ3C7D.js",
+      "_util-CauXilBV.js",
+      "_useBaseQuery-CseEOX8P.js",
+      "_useQuery-DWj9z9-K.js",
+      "_react-CaKr0epQ.js",
+      "_Button-CvKkpWMl.js",
+      "_Command-C-Iv33jt.js",
+      "_Dialog-n2MvzU6o.js",
+      "_Kbd-DEXG_-2h.js",
+      "_utils-DL-w7FsW.js",
+      "_RouteGuard-8LCf5kgV.js",
+      "_joinUrl-BR8hJ4G7.js",
+      "_createLucideIcon-dpyInQuO.js",
+      "_lib-CCN5VnO3.js",
+      "_jsx-runtime-lTuChwRC.js",
+      "_preload-helper-CRzLMJPS.js"
+    ],
+    "dynamicImports": [
+      "node_modules/zudoku/src/lib/plugins/search-pagefind/IndexingDialog.tsx"
+    ]
+  },
+  "node_modules/zudoku/src/lib/shiki.ts": {
+    "file": "assets/shiki-C5ukyFJ5.js",
+    "name": "shiki",
+    "src": "node_modules/zudoku/src/lib/shiki.ts",
+    "isDynamicEntry": true,
+    "imports": [
+      "_shiki-Bygh9aXi.js",
+      "_shiki-constants-Cbz7E3qi.js"
+    ]
+  },
+  "node_modules/zudoku/src/lib/ui/CodeTabs.tsx": {
+    "file": "assets/CodeTabs-DYsPY4yA.js",
+    "name": "CodeTabs",
+    "src": "node_modules/zudoku/src/lib/ui/CodeTabs.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-BWaJ3C7D.js",
+      "_dist-yFRPhZ-K.js",
+      "_react-CaKr0epQ.js",
+      "_utils-DL-w7FsW.js",
+      "_CodeBlock-C1vLS6VD.js",
+      "_shiki-Bygh9aXi.js",
+      "_cn-D0T3A-kS.js",
+      "_CodeTabPanel-C5xyVcYF.js",
+      "_SyntaxHighlight-DbFwEl8V.js",
+      "_jsx-runtime-lTuChwRC.js"
+    ]
+  },
+  "node_modules/zudoku/src/lib/ui/SyntaxHighlight.tsx": {
+    "file": "assets/SyntaxHighlight-D5fq-EvF.js",
+    "name": "SyntaxHighlight",
+    "src": "node_modules/zudoku/src/lib/ui/SyntaxHighlight.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_SyntaxHighlight-DbFwEl8V.js"
+    ]
+  },
+  "node_modules/zudoku/src/lib/util/hastToJsx.tsx": {
+    "file": "assets/hastToJsx-BtsUyjty.js",
+    "name": "hastToJsx",
+    "src": "node_modules/zudoku/src/lib/util/hastToJsx.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-BWaJ3C7D.js",
+      "_lib-BttBLMlh.js",
+      "_lib-C6sZ7wlx.js",
+      "_react-CaKr0epQ.js",
+      "_jsx-runtime-lTuChwRC.js"
+    ]
+  },
+  "pages/docs/changelog.mdx": {
+    "file": "assets/changelog-8ZT91BYd.js",
+    "name": "changelog",
+    "src": "pages/docs/changelog.mdx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_jsx-runtime-lTuChwRC.js",
+      "_lib-BttBLMlh.js"
+    ]
+  },
+  "pages/docs/errors.mdx": {
+    "file": "assets/errors-BZUUKVt3.js",
+    "name": "errors",
+    "src": "pages/docs/errors.mdx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_jsx-runtime-lTuChwRC.js",
+      "_lib-BttBLMlh.js"
+    ]
+  },
+  "pages/docs/getting-started.mdx": {
+    "file": "assets/getting-started-CLtcznFa.js",
+    "name": "getting-started",
+    "src": "pages/docs/getting-started.mdx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_jsx-runtime-lTuChwRC.js",
+      "_lib-BttBLMlh.js"
+    ]
+  },
+  "pages/docs/introduction.mdx": {
+    "file": "assets/introduction-D-2M1V6_.js",
+    "name": "introduction",
+    "src": "pages/docs/introduction.mdx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_jsx-runtime-lTuChwRC.js",
+      "_lib-BttBLMlh.js"
+    ]
+  },
+  "pages/docs/security.mdx": {
+    "file": "assets/security-Sezf7Ii_.js",
+    "name": "security",
+    "src": "pages/docs/security.mdx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_jsx-runtime-lTuChwRC.js",
+      "_lib-BttBLMlh.js"
+    ]
+  },
+  "virtual:zudoku-shiki-register": {
+    "file": "assets/_virtual_zudoku-shiki-register-CusCBJRF.js",
+    "name": "_virtual_zudoku-shiki-register",
+    "src": "virtual:zudoku-shiki-register",
+    "isDynamicEntry": true,
+    "imports": [
+      "_preload-helper-CRzLMJPS.js"
+    ],
+    "dynamicImports": [
+      "node_modules/@shikijs/themes/dist/github-light.mjs",
+      "node_modules/@shikijs/themes/dist/github-dark.mjs",
+      "node_modules/@shikijs/langs/dist/shellscript.mjs",
+      "node_modules/@shikijs/langs/dist/javascript.mjs",
+      "node_modules/@shikijs/langs/dist/jsx.mjs",
+      "node_modules/@shikijs/langs/dist/typescript.mjs",
+      "node_modules/@shikijs/langs/dist/tsx.mjs",
+      "node_modules/@shikijs/langs/dist/json.mjs",
+      "node_modules/@shikijs/langs/dist/jsonc.mjs",
+      "node_modules/@shikijs/langs/dist/yaml.mjs",
+      "node_modules/@shikijs/langs/dist/python.mjs",
+      "node_modules/@shikijs/langs/dist/java.mjs",
+      "node_modules/@shikijs/langs/dist/go.mjs",
+      "node_modules/@shikijs/langs/dist/graphql.mjs",
+      "node_modules/@shikijs/langs/dist/html.mjs",
+      "node_modules/@shikijs/langs/dist/css.mjs",
+      "node_modules/@shikijs/langs/dist/xml.mjs",
+      "node_modules/@shikijs/langs/dist/markdown.mjs",
+      "node_modules/@shikijs/langs/dist/mdx.mjs"
+    ]
+  }
+}

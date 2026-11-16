@@ -1,0 +1,32 @@
+{
+  "version": 3,
+  "framework": {
+    "version": "0.93.2"
+  },
+  "routes": [
+    {
+      "src": "/",
+      "dest": "/docs/introduction",
+      "status": 301,
+      "headers": {
+        "Location": "/docs/introduction"
+      }
+    },
+    {
+      "src": "/docs",
+      "dest": "/docs/introduction",
+      "status": 301,
+      "headers": {
+        "Location": "/docs/introduction"
+      }
+    },
+    {
+      "src": "/redoc",
+      "dest": "/docs/reference",
+      "status": 301,
+      "headers": {
+        "Location": "/docs/reference"
+      }
+    }
+  ]
+}
