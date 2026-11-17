@@ -29,6 +29,7 @@ const config: ZudokuConfig = {
   header: {
     navigation: [
       { label: "快速开始", to: "/docs/getting-started" },
+      { label: "资源趋势", to: "/docs/trends" },
       { label: "API Reference", to: "/docs/reference" },
       { label: "健康检查", to: "/health", target: "_blank" },
     ],
@@ -41,6 +42,7 @@ const config: ZudokuConfig = {
       items: [
         { type: "link", label: "概览", icon: "house", to: "/docs/introduction" },
         { type: "link", label: "快速开始", icon: "rocket", to: "/docs/getting-started" },
+        { type: "link", label: "七天资源趋势", icon: "chart-no-axes-combined", to: "/docs/trends" },
         { type: "link", label: "访问与安全", icon: "shield-check", to: "/docs/security" },
         { type: "link", label: "响应与错误", icon: "triangle-alert", to: "/docs/errors" },
         { type: "link", label: "版本记录", icon: "history", to: "/docs/changelog" },

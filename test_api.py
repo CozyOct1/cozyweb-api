@@ -22,11 +22,15 @@ with request("/") as response:
     assert response.status == 200
     assert response.headers.get_content_type() == "text/html"
 
+with request("/docs/trends") as response:
+    assert response.status == 200
+    assert "七天资源趋势" in response.read().decode("utf-8")
+
 health = get_json("/health")
-assert health == {"status": "ok", "snapshot": "fresh", "version": "2.0.0"}
+assert health == {"status": "ok", "snapshot": "fresh", "version": "2.1.0"}
 
 meta = get_json("/api/v1/meta")
-assert meta["version"] == "2.0.0"
+assert meta["version"] == "2.1.0"
 assert meta["mode"] == "read-only"
 
 overview = get_json("/api/v1/overview")
@@ -59,9 +63,9 @@ assert automation["backup_timer"]["enabled"] is True
 assert automation["backup_timer"]["active"] is True
 
 assert len(get_json("/api/v1/projects")) == 8
-assert get_json("/api/status")["api_version"] == "2.0.0"
+assert get_json("/api/status")["api_version"] == "2.1.0"
 assert len(get_json("/api/services")) == 9
-assert get_json("/api/version")["version"] == "2.0.0"
+assert get_json("/api/version")["version"] == "2.1.0"
 
 schema = get_json("/openapi.json")
 for path in (
@@ -71,7 +75,7 @@ for path in (
     "/api/v1/backups/latest", "/api/v1/automation",
 ):
     assert path in schema["paths"]
-assert schema["info"]["version"] == "2.0.0"
+assert schema["info"]["version"] == "2.1.0"
 
 for invalid in ("/api/v1/services/missing", "/does-not-exist", "/../etc/passwd"):
     try:

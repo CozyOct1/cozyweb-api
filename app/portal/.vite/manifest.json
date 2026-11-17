@@ -1114,10 +1114,10 @@
       "_createLucideIcon-dpyInQuO.js"
     ]
   },
-  "node_modules/.zudoku/processed/docs-reference-cozyweb-openapi.json.js?d=1794820130557": {
-    "file": "assets/docs-reference-cozyweb-openapi.json-C13gXg8W.js",
+  "node_modules/.zudoku/processed/docs-reference-cozyweb-openapi.json.js?d=1794909213693": {
+    "file": "assets/docs-reference-cozyweb-openapi.json-5DHkFUsM.js",
     "name": "docs-reference-cozyweb-openapi.json",
-    "src": "node_modules/.zudoku/processed/docs-reference-cozyweb-openapi.json.js?d=1794820130557",
+    "src": "node_modules/.zudoku/processed/docs-reference-cozyweb-openapi.json.js?d=1794909213693",
     "isDynamicEntry": true
   },
   "node_modules/@fontsource-variable/geist-mono/files/geist-mono-cyrillic-ext-wght-normal.woff2": {
@@ -1319,7 +1319,7 @@
     ]
   },
   "node_modules/zudoku/src/app/entry.client.tsx": {
-    "file": "assets/entry.client-BYKtIdc9.js",
+    "file": "assets/entry.client-9Efl2vpe.js",
     "name": "entry.client",
     "src": "node_modules/zudoku/src/app/entry.client.tsx",
     "isEntry": true,
@@ -1366,8 +1366,9 @@
       "_Spinner-DhDugmhf.js"
     ],
     "dynamicImports": [
-      "node_modules/.zudoku/processed/docs-reference-cozyweb-openapi.json.js?d=1794820130557",
+      "node_modules/.zudoku/processed/docs-reference-cozyweb-openapi.json.js?d=1794909213693",
       "node_modules/zudoku/src/lib/plugins/markdown/MdxPage.tsx",
+      "pages/docs/trends.mdx",
       "pages/docs/security.mdx",
       "pages/docs/introduction.mdx",
       "pages/docs/getting-started.mdx",
@@ -1381,7 +1382,7 @@
       "virtual:zudoku-shiki-register"
     ],
     "css": [
-      "assets/entry-PqiounIk.css"
+      "assets/entry-aQ2GbkBp.css"
     ],
     "assets": [
       "assets/geist-cyrillic-ext-wght-normal-DjL33-gN.woff2",
@@ -2133,7 +2134,7 @@
     ]
   },
   "pages/docs/changelog.mdx": {
-    "file": "assets/changelog-BpnOjDB9.js",
+    "file": "assets/changelog-C-0jRqXi.js",
     "name": "changelog",
     "src": "pages/docs/changelog.mdx",
     "isDynamicEntry": true,
@@ -2153,7 +2154,7 @@
     ]
   },
   "pages/docs/getting-started.mdx": {
-    "file": "assets/getting-started-BGtZLCRb.js",
+    "file": "assets/getting-started-Cl3w5GSV.js",
     "name": "getting-started",
     "src": "pages/docs/getting-started.mdx",
     "isDynamicEntry": true,
@@ -2163,7 +2164,7 @@
     ]
   },
   "pages/docs/introduction.mdx": {
-    "file": "assets/introduction-B4b2S6L0.js",
+    "file": "assets/introduction-CbPSthu3.js",
     "name": "introduction",
     "src": "pages/docs/introduction.mdx",
     "isDynamicEntry": true,
@@ -2173,13 +2174,25 @@
     ]
   },
   "pages/docs/security.mdx": {
-    "file": "assets/security-CazOAYIr.js",
+    "file": "assets/security-CseZit2c.js",
     "name": "security",
     "src": "pages/docs/security.mdx",
     "isDynamicEntry": true,
     "imports": [
       "_jsx-runtime-lTuChwRC.js",
       "_lib-BttBLMlh.js"
+    ]
+  },
+  "pages/docs/trends.mdx": {
+    "file": "assets/trends-CJHGfl33.js",
+    "name": "trends",
+    "src": "pages/docs/trends.mdx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-BWaJ3C7D.js",
+      "_jsx-runtime-lTuChwRC.js",
+      "_lib-BttBLMlh.js",
+      "_react-CaKr0epQ.js"
     ]
   },
   "virtual:zudoku-shiki-register": {
