@@ -51,3 +51,6 @@ docker exec -i fastapi python - < test_api.py
 - 不提供写接口、命令执行、Docker 控制或 systemd 控制。
 
 项目由 `cozy` 维护，仅用于 CozyWeb Homelab。
+
+## 每周阅读与建设简报
+`digest/weekly_digest.py` 从 Miniflux 最近七天的订阅条目中按来源最多选两篇，汇总本周公开建设文章及状态采样数量。`--preview` 仅输出预览；正式运行前自动创建 Typecho SQLite 在线备份，以 ISO 周 slug 防止重复发布。systemd timer 每周日 20:00 Asia/Shanghai 执行，不需要 API 凭据。
