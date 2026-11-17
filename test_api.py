@@ -48,6 +48,9 @@ assert any(item["name"] == "fastapi" for item in containers["containers"])
 history = get_json("/api/v1/infrastructure/history?limit=10")
 assert history["limit"] == 10
 assert history["count"] <= 10
+assert history["count"] >= 1
+assert all({"generated_at", "cpu_percent", "memory_available_bytes", "swap_used_bytes", "disk_free_bytes"} <= sample.keys() for sample in history["samples"])
+assert [sample["generated_at"] for sample in history["samples"]] == sorted(sample["generated_at"] for sample in history["samples"])
 
 services = get_json("/api/v1/services")
 assert len(services) == 9
@@ -85,4 +88,4 @@ for invalid in ("/api/v1/services/missing", "/does-not-exist", "/../etc/passwd")
     else:
         raise AssertionError(f"{invalid} must return 404")
 
-print("CozyWeb API 2.0 interface tests: PASS")
+print("CozyWeb API 2.1 interface tests: PASS")
