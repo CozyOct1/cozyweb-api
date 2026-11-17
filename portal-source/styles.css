@@ -2,6 +2,21 @@
 body { font-feature-settings: "kern" 1, "liga" 1; }
 header img[alt="CozyWeb API"] { border-radius: 999px; box-shadow: 0 6px 20px rgb(23 59 50 / 16%); }
 pre { scrollbar-width: thin; }
+.history-summary, .history-note, .history-range { color: #64748b; }
+.history-summary { margin: 1.5rem 0; }
+.history-note { margin-top: 1rem; font-size: .875rem; }
+.history-grid-layout { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin: 1.5rem 0; }
+.history-card { min-width: 0; padding: 1rem; border: 1px solid #d8e2df; border-radius: .75rem; background: #fff; }
+.dark .history-card { background: #182522; border-color: #344740; }
+.history-card-heading { display: flex; align-items: baseline; justify-content: space-between; gap: .5rem; }
+.history-card-heading h2 { margin: 0; font-size: 1rem; }
+.history-card-heading strong { white-space: nowrap; font-size: 1.15rem; }
+.history-card svg { display: block; width: 100%; height: auto; margin-top: .75rem; }
+.history-grid { stroke: #d8e2df; stroke-dasharray: 3 5; }
+.dark .history-grid { stroke: #344740; }
+.history-axis { fill: #64748b; font-size: 11px; }
+.history-range { margin: .25rem 0 0; font-size: .8rem; }
+@media (max-width: 900px) { .history-grid-layout { grid-template-columns: 1fr; } }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
 }

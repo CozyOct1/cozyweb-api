@@ -1,28 +1,18 @@
-# Zudoku App
+# CozyWeb API 开发者门户
 
-This Zudoku app that was created with [`create-zudoku`](https://zudoku.dev/docs).
+此目录保存 Zudoku 源码。页面与侧边栏在 `pages/docs/` 和 `zudoku.config.tsx` 中维护；`components/HistoryCharts.tsx` 从现有只读历史接口绘制四项资源趋势。
 
-## Getting Started
-
-First, run the development server:
+## 构建
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
+npm ci
+npm run lint
+npx tsc --noEmit
+npm run build
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+将 `dist/` 中的静态文件同步到 `../app/portal/`，不复制 sourcemap；生产镜像不运行 Node.js。`../app/main.py` 负责提供这些静态文件，Caddy 保护 `/docs/*`。
 
-You can start editing the page by modifying `pages/intro.mdx`. You will see the content
-automatically update as you save the file.
+OpenAPI 定义从当前 FastAPI 路由导出到 `apis/cozyweb-openapi.json`。更新 JSON 路由或版本时，同步重建门户并核对 API Reference。
 
-## Learn More
-
-To learn more about Zudoku, you can visit the [Zudoku documentation](https://zudoku.dev/docs).
-
-To connect with the community join the
-[GitHub Discussions](https://github.com/zuplo/zudoku/discussions) or
-[Discord](https://discord.zudoku.dev).
+开发流程、接口清单与安全边界见仓库根目录 [README](../README.md)。

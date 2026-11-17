@@ -1,4 +1,4 @@
-import{t as e}from"./jsx-runtime-lTuChwRC.js";import{n as t}from"./lib-BttBLMlh.js";var n=e(),r=`/health、/api/v1/meta、/api/v1/overview 及兼容用的低敏感旧接口可直接通过 HTTPS 读取。它们不接受写操作。`,i=[{depth:1,text:`访问与安全`,id:`访问与安全`,children:[{depth:2,text:`公开 JSON 接口`,id:`公开-json-接口`},{depth:2,text:`受保护的运维数据`,id:`受保护的运维数据`},{depth:2,text:`受保护的开发者门户`,id:`受保护的开发者门户`},{depth:2,text:`传输安全`,id:`传输安全`}]}],a={title:`访问与安全`,description:`CozyWeb API 的公开边界、认证和数据原则。`,lastModifiedTime:`2026-11-16T09:08:24.621Z`},o=`pages/docs/security.mdx`;function s(e){let r={caution:`caution`,code:`code`,h1:`h1`,h2:`h2`,li:`li`,p:`p`,ul:`ul`,...t(),...e.components};return(0,n.jsxs)(n.Fragment,{children:[(0,n.jsx)(r.h1,{id:`访问与安全`,children:`访问与安全`}),`
+import{t as e}from"./jsx-runtime-lTuChwRC.js";import{n as t}from"./lib-BttBLMlh.js";var n=e(),r=`/health、/api/v1/meta、/api/v1/overview 及兼容用的低敏感旧接口可直接通过 HTTPS 读取。它们不接受写操作。`,i=[{depth:1,text:`访问与安全`,id:`访问与安全`,children:[{depth:2,text:`公开 JSON 接口`,id:`公开-json-接口`},{depth:2,text:`受保护的运维数据`,id:`受保护的运维数据`},{depth:2,text:`受保护的开发者门户`,id:`受保护的开发者门户`},{depth:2,text:`传输安全`,id:`传输安全`}]}],a={title:`访问与安全`,description:`CozyWeb API 的公开边界、认证和数据原则。`,lastModifiedTime:`2026-11-16T09:08:24.000Z`},o=`pages/docs/security.mdx`;function s(e){let r={caution:`caution`,code:`code`,h1:`h1`,h2:`h2`,li:`li`,p:`p`,ul:`ul`,...t(),...e.components};return(0,n.jsxs)(n.Fragment,{children:[(0,n.jsx)(r.h1,{id:`访问与安全`,children:`访问与安全`}),`
 `,(0,n.jsx)(r.h2,{id:`公开-json-接口`,children:`公开 JSON 接口`}),`
 `,(0,n.jsxs)(r.p,{children:[(0,n.jsx)(r.code,{inline:`true`,children:`/health`}),`、`,(0,n.jsx)(r.code,{inline:`true`,children:`/api/v1/meta`}),`、`,(0,n.jsx)(r.code,{inline:`true`,children:`/api/v1/overview`}),` 及兼容用的低敏感旧接口可直接通过 HTTPS 读取。它们不接受写操作。`]}),`
 `,(0,n.jsx)(r.h2,{id:`受保护的运维数据`,children:`受保护的运维数据`}),`
@@ -15,4 +15,4 @@ import{t as e}from"./jsx-runtime-lTuChwRC.js";import{n as t}from"./lib-BttBLMlh.
 `,(0,n.jsx)(r.li,{children:`API 容器不挂载 Docker Socket，不能调用 systemctl，不能执行宿主机命令。`}),`
 `,(0,n.jsx)(r.li,{children:`所有路径均限制为每客户端每分钟 120 次请求。`}),`
 `]})]})}function c(e={}){let{wrapper:r}={...t(),...e.components};return r?(0,n.jsx)(r,{...e,children:(0,n.jsx)(s,{...e})}):s(e)}export{o as __filepath,c as default,r as excerpt,a as frontmatter,i as tableOfContents};
-//# sourceMappingURL=security-CazOAYIr.js.map
+//# sourceMappingURL=security-CseZit2c.js.map

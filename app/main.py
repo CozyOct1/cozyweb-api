@@ -13,7 +13,7 @@ from pydantic import BaseModel, Field, HttpUrl
 from starlette.middleware.base import BaseHTTPMiddleware
 from starlette.responses import FileResponse, JSONResponse, Response
 
-API_VERSION = "2.0.0"
+API_VERSION = "2.1.0"
 STARTED_AT = datetime.now(UTC)
 STARTED_MONOTONIC = monotonic()
 APP_DIR = Path(__file__).parent

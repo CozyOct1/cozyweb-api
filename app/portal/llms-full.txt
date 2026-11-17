@@ -5,6 +5,29 @@
 
 ---
 
+## Document: 七天资源趋势
+
+查看 CozyWeb 服务器的 CPU、可用内存、Swap 和磁盘历史变化。
+
+URL: /docs/trends
+
+
+# 七天资源趋势
+
+import HistoryCharts from "../../components/HistoryCharts";
+
+# 七天资源趋势
+
+这里展示服务器已采集的历史指标。采集器每五分钟写入一次数据，最多保留七天；新建采集器未满七天时，图表会如实显示已有的时间范围。
+
+<HistoryCharts />
+
+数据来源：[历史指标 API](/docs/reference)。本页与接口均由 Caddy Basic Auth 保护。
+
+
+
+---
+
 ## Document: 访问与安全
 
 CozyWeb API 的公开边界、认证和数据原则。
@@ -59,7 +82,7 @@ URL: /docs/introduction
 CozyWeb API 是这套 Homelab 的程序化入口。它以 FastAPI 提供稳定的 JSON 接口，用于读取宿主机资源、容器状态、服务目录、加密备份、systemd 自动化和七天历史指标。
 
 :::tip[当前版本]
-API `v2.0.0` · HTTPS · JSON · 只读
+API `v2.1.0` · HTTPS · JSON · 只读
 :::
 
 ## 核心特性
@@ -69,6 +92,7 @@ API `v2.0.0` · HTTPS · JSON · 只读
 - **安全分层**：健康检查和低敏感摘要公开，精确主机、容器和备份数据受认证保护。
 - **隔离采集**：宿主机采集器仅写入 JSON 快照，API 容器只读挂载，不挂载 Docker Socket。
 - **可自动化**：可供监控、脚本、个人工具和后续应用复用。
+- **资源趋势**：在开发者门户查看 CPU、可用内存、Swap 和磁盘的实际历史采样。
 
 ## 基础地址
 
@@ -83,10 +107,10 @@ curl --fail --silent https://api.cozyweb.cloud/health
 ```
 
 ```json
-{"status":"ok","snapshot":"fresh","version":"2.0.0"}
+{"status":"ok","snapshot":"fresh","version":"2.1.0"}
 ```
 
-[查看快速开始](/docs/getting-started) · [浏览 API Reference](/docs/reference)
+[查看资源趋势](/docs/trends) · [查看快速开始](/docs/getting-started) · [浏览 API Reference](/docs/reference)
 
 
 
@@ -201,6 +225,12 @@ URL: /docs/changelog
 # 版本记录
 
 # 版本记录
+
+## 2.1.0 · 七天资源趋势
+
+- 开发者门户新增 CPU、可用内存、Swap 和磁盘趋势图。
+- 图表读取既有七天历史接口，按实际采样跨度显示，不新增数据存储或写接口。
+- 保持 API JSON 路径和响应兼容，趋势页沿用 Caddy Basic Auth。
 
 ## 2.0.0 · Homelab API
 
