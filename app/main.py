@@ -112,6 +112,7 @@ class OverviewResponse(BaseModel):
 
 
 SERVICES = (
+    Service(slug="omni-tools", name="Omni Tools", url="https://tools.cozyweb.cloud/", access="public", purpose="图片裁剪、格式转换及其他浏览器工具"),
     Service(slug="blog", name="CozyWeb 博客", url="https://cozyweb.cloud", access="public", purpose="个人博客与建设日记", container="typecho"),
     Service(slug="homepage", name="Homepage", url="https://home.cozyweb.cloud", access="authenticated", purpose="统一服务导航", container="homepage"),
     Service(slug="uptime-kuma", name="Uptime Kuma", url="https://status.cozyweb.cloud", access="authenticated", purpose="可用性监控与邮件告警", container="uptime-kuma"),
